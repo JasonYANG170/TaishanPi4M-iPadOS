@@ -1,0 +1,471 @@
+DDR b8ce94f14b cym 25/09/26-15:48.05,fwver: v1.20
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+ch0 ttot6
+LPDDR5, 2400MHz
+channel[0] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch1 ttot6
+channel[1] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch2 ttot6
+channel[2] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch3 ttot6
+channel[3] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+Manufacturer ID:0xff
+DQS rds:h1,h1,
+CH0 RX Vref:26.3%, TX Vref:19.0%,19.0%
+DQ rds:l2 h1 l0 l0 h1 l0 h2 h1 , l0 h1 l2 h3 h1 h7 h1 h1
+DQS rds:l0,h1,
+CH1 RX Vref:26.7%, TX Vref:20.0%,19.0%
+DQ rds:l4 h1 l1 h1 h5 h7 h3 h1 , l0 h2 h3 h1 h3 h7 h1 h5
+DQS rds:l0,l0,
+CH2 RX Vref:27.5%, TX Vref:21.0%,21.0%
+DQ rds:h2 h6 h3 h6 h3 h2 h4 h6 , h2 h6 h4 h3 l0 h3 h1 h4
+DQS rds:h1,h1,
+CH3 RX Vref:29.3%, TX Vref:19.0%,19.0%
+DQ rds:h4 l0 h1 h2 l0 h3 h5 l1 , h4 l1 h3 l0 l0 l0 h2 h6
+stride=0x2, ddr_config=0x6
+hash ch_mask0-1 0x20 0x40, bank_mask0-3 0x0 0x2400 0x44800 0x89000, rank_mask0 0x2000
+change to F1: 534MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+change to F2: 1320MHz
+ch0 ttot8
+ch1 ttot8
+ch2 ttot8
+ch3 ttot8
+change to F3: 1968MHz
+ch0 ttot7
+ch1 ttot7
+ch2 ttot7
+ch3 ttot7
+change to F0: 2400MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+out
+U-Boot SPL 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+Trying to boot from MMC2
+## Checking hash(es) for config config-1 ... OK
+## Checking hash(es) for Image atf-1 ... sha256+ OK
+## Checking hash(es) for Image u-boot ... sha256+ OK
+## Checking hash(es) for Image fdt-1 ... sha256+ OK
+## Checking hash(es) for Image atf-2 ... sha256+ OK
+## Checking hash(es) for Image atf-3 ... sha256+ OK
+INFO:    Preloader serial: 2
+NOTICE:  BL31: v2.3():v2.3-868-g040d2de11:derrick.huang, fwver: v1.48
+NOTICE:  BL31: Built : 15:02:44, Dec 19 2024
+INFO:    spec: 0x1
+INFO:    code: 0x88
+INFO:    ext 32k is not valid
+INFO:    ddr: stride-en 4CH
+INFO:    GICv3 without legacy support detected.
+INFO:    ARM GICv3 driver initialized in EL3
+INFO:    valid_cpu_msk=0xff bcore0_rst = 0x0, bcore1_rst = 0x0
+INFO:    l3 cache partition cfg-0
+INFO:    system boots from cpu-hwid-0
+INFO:    bypass memory repair
+INFO:    idle_st=0x21fff, pd_st=0x11fff9, repair_st=0xfff70001
+INFO:    dfs DDR fsp_params[0].freq_mhz= 2400MHz
+INFO:    dfs DDR fsp_params[1].freq_mhz= 534MHz
+INFO:    dfs DDR fsp_params[2].freq_mhz= 1320MHz
+INFO:    dfs DDR fsp_params[3].freq_mhz= 1968MHz
+INFO:    BL31: Initialising Exception Handling Framework
+INFO:    BL31: Initializing runtime services
+WARNING: No OPTEE provided by BL2 boot loader, Booting device without OPTEE initialization. SMC`s destined for OPTEE will return SMC_UNK
+ERROR:   Error initializing runtime service opteed_fast
+INFO:    BL31: Preparing for EL3 exit to normal world
+INFO:    Entry point address = 0x800000
+INFO:    SPSR = 0x3c9
+U-Boot 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+DRAM:  32 GiB (total 31.7 GiB)
+Core:  796 devices, 31 uclasses, devicetree: separate
+MMC:   mmc@fe2c0000: 0, mmc@fe2e0000: 1
+Loading Environment from nowhere...
+Loading Environment from nowhere... OK
+In:    serial@feb50000
+Out:   serial@feb50000
+Err:   serial@feb50000
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+Net:   eth1: ethernet@fe1c0000, eth0: ethernet@fe1b0000
+Hit any key to stop autoboot: 1
+Hit any key to stop autoboot: 0
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> setenv ipaddr [LAN address]; setenv serverip [LAN address]; setenv netmask 255.255.255.0; setenv netretry once; setenv ethact ethernet@fe1c0000; if tftpboot ${fdt_addr_r} recovery/board.dtb && tftpboot 0x0a000000 recovery/Image; then booti 0x0a000000 - ${fdt_addr_r}; fi
+ethernet@fe1c0000 Waiting for PHY auto negotiation to complete....... done
+Using ethernet@fe1c0000 device
+TFTP from server [LAN address]; our IP address is [LAN address]
+Filename 'recovery/board.dtb'.
+Load address: 0x12000000
+Loading: *####################
+	 54.7 KiB/s
+done
+Bytes transferred = 289360 (46a50 hex)
+Using ethernet@fe1c0000 device
+TFTP from server [LAN address]; our IP address is [LAN address]
+Filename 'recovery/Image'.
+Load address: 0xa000000
+Loading: *#################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################
+	 9.9 MiB/s
+done
+Bytes transferred = 5251488 (5021a0 hex)
+## Flattened Device Tree blob at 12000000
+   Booting using the fdt blob at 0x12000000
+Working FDT set to 12000000
+   Loading Device Tree to 00000000ece61000, end 00000000eceaaa4f ... OK
+Working FDT set to ece61000
+[image_setup_libfdt] called
+[image_setup_libfdt] calling fdt_fixup_ethernet
+[fdt_fixup_ethernet] called
+[fdt_fixup_ethernet] alias #0: name='csi2dcphy0', path='/csi2-dcphy0'
+[fdt_fixup_ethernet] alias #1: name='csi2dcphy1', path='/csi2-dcphy1'
+[fdt_fixup_ethernet] alias #2: name='csi2dphy0', path='/csi2-dphy0'
+[fdt_fixup_ethernet] alias #3: name='csi2dphy1', path='/csi2-dphy1'
+[fdt_fixup_ethernet] alias #4: name='csi2dphy2', path='/csi2-dphy2'
+[fdt_fixup_ethernet] alias #5: name='csi2dphy3', path='/csi2-dphy3'
+[fdt_fixup_ethernet] alias #6: name='csi2dphy4', path='/csi2-dphy4'
+[fdt_fixup_ethernet] alias #7: name='csi2dphy5', path='/csi2-dphy5'
+[fdt_fixup_ethernet] alias #8: name='dsi0', path='/dsi@fde20000'
+[fdt_fixup_ethernet] alias #9: name='dsi1', path='/dsi@fde30000'
+[fdt_fixup_ethernet] alias #10: name='ethernet1', path='/ethernet@fe1c0000'
+[fdt_fixup_ethernet] env var for alias 'ethernet1' is 'eth1addr', value='[MAC redacted]'
+[fdt_fixup_ethernet] Patching node '/ethernet@fe1c0000' (offset 122212) with MAC [MAC redacted]
+[fdt_fixup_ethernet] alias #11: name='gpio0', path='/pinctrl/gpio@fd8a0000'
+[fdt_fixup_ethernet] alias #12: name='gpio1', path='/pinctrl/gpio@fec20000'
+[fdt_fixup_ethernet] alias #13: name='gpio2', path='/pinctrl/gpio@fec30000'
+[fdt_fixup_ethernet] alias #14: name='gpio3', path='/pinctrl/gpio@fec40000'
+[fdt_fixup_ethernet] alias #15: name='gpio4', path='/pinctrl/gpio@fec50000'
+[fdt_fixup_ethernet] alias #16: name='i2c0', path='/i2c@fd880000'
+[fdt_fixup_ethernet] alias #17: name='i2c1', path='/i2c@fea90000'
+[fdt_fixup_ethernet] alias #18: name='i2c2', path='/i2c@feaa0000'
+[fdt_fixup_ethernet] alias #19: name='i2c3', path='/i2c@feab0000'
+[fdt_fixup_ethernet] alias #20: name='i2c4', path='/i2c@feac0000'
+[fdt_fixup_ethernet] alias #21: name='i2c5', path='/i2c@fead0000'
+[fdt_fixup_ethernet] alias #22: name='i2c6', path='/i2c@fec80000'
+[fdt_fixup_ethernet] alias #23: name='i2c7', path='/i2c@fec90000'
+[fdt_fixup_ethernet] alias #24: name='i2c8', path='/i2c@feca0000'
+[fdt_fixup_ethernet] alias #25: name='rkcif_mipi_lvds0', path='/rkcif-mipi-lvds'
+[fdt_fixup_ethernet] alias #26: name='rkcif_mipi_lvds1', path='/rkcif-mipi-lvds1'
+[fdt_fixup_ethernet] alias #27: name='rkcif_mipi_lvds2', path='/rkcif-mipi-lvds2'
+[fdt_fixup_ethernet] alias #28: name='rkcif_mipi_lvds3', path='/rkcif-mipi-lvds3'
+[fdt_fixup_ethernet] alias #29: name='rkcif_mipi_lvds4', path='/rkcif-mipi-lvds4'
+[fdt_fixup_ethernet] alias #30: name='rkcif_mipi_lvds5', path='/rkcif-mipi-lvds5'
+[fdt_fixup_ethernet] alias #31: name='rkvdec0', path='/rkvdec-core@fdc38000'
+[fdt_fixup_ethernet] alias #32: name='rkvdec1', path='/rkvdec-core@fdc48000'
+[fdt_fixup_ethernet] alias #33: name='rkvenc0', path='/rkvenc-core@fdbd0000'
+[fdt_fixup_ethernet] alias #34: name='rkvenc1', path='/rkvenc-core@fdbe0000'
+[fdt_fixup_ethernet] alias #35: name='jpege0', path='/jpege-core@fdba0000'
+[fdt_fixup_ethernet] alias #36: name='jpege1', path='/jpege-core@fdba4000'
+[fdt_fixup_ethernet] alias #37: name='jpege2', path='/jpege-core@fdba8000'
+[fdt_fixup_ethernet] alias #38: name='jpege3', path='/jpege-core@fdbac000'
+[fdt_fixup_ethernet] alias #39: name='serial0', path='/serial@fd890000'
+[fdt_fixup_ethernet] alias #40: name='serial1', path='/serial@feb40000'
+[fdt_fixup_ethernet] alias #41: name='serial2', path='/serial@feb50000'
+[fdt_fixup_ethernet] alias #42: name='serial3', path='/serial@feb60000'
+[fdt_fixup_ethernet] alias #43: name='serial4', path='/serial@feb70000'
+[fdt_fixup_ethernet] alias #44: name='serial5', path='/serial@feb80000'
+[fdt_fixup_ethernet] alias #45: name='serial6', path='/serial@feb90000'
+[fdt_fixup_ethernet] alias #46: name='serial7', path='/serial@feba0000'
+[fdt_fixup_ethernet] alias #47: name='serial8', path='/serial@febb0000'
+[fdt_fixup_ethernet] alias #48: name='serial9', path='/serial@febc0000'
+[fdt_fixup_ethernet] alias #49: name='spi0', path='/spi@feb00000'
+[fdt_fixup_ethernet] alias #50: name='spi1', path='/spi@feb10000'
+[fdt_fixup_ethernet] alias #51: name='spi2', path='/spi@feb20000'
+[fdt_fixup_ethernet] alias #52: name='spi3', path='/spi@feb30000'
+[fdt_fixup_ethernet] alias #53: name='spi4', path='/spi@fecb0000'
+[fdt_fixup_ethernet] alias #54: name='spi5', path='/spi@fe2b0000'
+[fdt_fixup_ethernet] alias #55: name='hdcp0', path='/hdcp@fde40000'
+[fdt_fixup_ethernet] alias #56: name='hdcp1', path='/hdcp@fde70000'
+[fdt_fixup_ethernet] alias #57: name='dp0', path='/dp@fde50000'
+[fdt_fixup_ethernet] alias #58: name='dp1', path='/dp@fde60000'
+[fdt_fixup_ethernet] alias #59: name='edp0', path='/edp@fdec0000'
+[fdt_fixup_ethernet] alias #60: name='edp1', path='/edp@fded0000'
+[fdt_fixup_ethernet] alias #61: name='ethernet0', path='/ethernet@fe1b0000'
+[fdt_fixup_ethernet] env var for alias 'ethernet0' is 'ethaddr', value='[MAC redacted]'
+[fdt_fixup_ethernet] Patching node '/ethernet@fe1b0000' (offset 210252) with MAC [MAC redacted]
+[fdt_fixup_ethernet] alias #62: name='hdptx0', path='/phy@fed60000'
+[fdt_fixup_ethernet] alias #63: name='hdptx1', path='/phy@fed70000'
+[fdt_fixup_ethernet] alias #64: name='hdptxhdmi0', path='/phy@fed60000'
+[fdt_fixup_ethernet] alias #65: name='hdptxhdmi1', path='/phy@fed70000'
+[fdt_fixup_ethernet] alias #66: name='hdmi0', path='/hdmi@fde80000'
+[fdt_fixup_ethernet] alias #67: name='hdmi1', path='/hdmi@fdea0000'
+[fdt_fixup_ethernet] alias #68: name='hdmirx0', path='/hdmirx-controller@fdee0000'
+[fdt_fixup_ethernet] alias #69: name='usbdp0', path='/phy@fed80000'
+[fdt_fixup_ethernet] alias #70: name='usbdp1', path='/phy@fed90000'
+[fdt_fixup_ethernet] alias #71: name='mmc0', path='/mmc@fe2e0000'
+[fdt_fixup_ethernet] alias #72: name='mmc1', path='/mmc@fe2c0000'
+[fdt_fixup_ethernet] alias #73: name='mmc2', path='/mmc@fe2d0000'
+[fdt_fixup_ethernet] SUMMARY: aliases found=74, attempted=2, skipped=0, patched=2
+[image_setup_libfdt] calling ft_board_setup
+[ft_board_setup] called (weak stub)
+Starting kernel ...
+LAUNCHER: EL=02 copying the firmware volume to 0x200000
+LAUNCHER: DW WDT NOT armed (LAUNCHER_WDT=0)
+LAUNCHER: jumping to 0x200000 + 0x9728
+UEFI firmware (version 2f3f826 built at 17:44:33 on Dec  9 2026)
+Tianocore/EDK2 firmware version 2f3f826
+Setup (ESC/F2)   Shell (F1)   Reset to MaskROM (F4)   Continue (Enter)
+LCKFB Taishan Pi 4M V1Rockchip RK35880.81 GHz2f3f82632768 MB RAM
+<English>                     Select Language                                                                        >Device Manager                                           >Boot Manager                                             >Boot Maintenance Manager                                                                                          Continue                                                 Reset
+                                                                                  ^v=Move Highlight                               <Enter>=Select Entry      This is the option
+one adjusts to change
+the language for the
+current system
+This is the option
+one adjusts to change
+the language for the
+current system
+    <English>                     Select Language                                                                                              ^v=Move Highlight       <Enter>=Select Entry                                 >Device Manager                                        This selection will
+take you to the
+Device Manager
+       >Device Manager                                                                                                                          ^v=Move Highlight       <Enter>=Select Entry                                 >Boot Manager                                          This selection will
+take you to the Boot
+Manager
+/------------------------------------------------------------------------------\
+||
+                                Boot Manager                                  \------------------------------------------------------------------------------/
+/------------------------------------------------------------------------------\
+||
+||
+\------------------------------------------------------------------------------/
+                                                            Boot Manager Menu                                                                                                 UEFI Shell                                               Reset to MaskROM                                         UEFI Angelbird/Hoodman USD00 [device serial redacted] SD Device          UEFI SanDisk DA6256 [device serial redacted] eMMC User Data              UEFI SanDisk DA6256 [device serial redacted] eMMC Boot 1                 UEFI SanDisk DA6256 [device serial redacted] eMMC Boot 2                                                                          Use the <^> and <v> keys to choose a boot option,        the <Enter> key to select a boot option, and the         <Esc> key to exit the Boot Manager Menu.
+                                                       Esc=Exit                   ^v=Move Highlight       <Enter>=Select Entry                              Device Path :
+MemoryMapped(0xB,0x3EB
+4F000,0x3F59033F)/FvFi
+le(7C04A583-9E3E-4F1C-
+AD65-E05268D0B4D1)
+UEFI Interactive Shell v2.2
+EDK II
+UEFI v2.70 (EDK II, 0x00010000)
+Mapping table
+      FS0: Alias(s):HD1b:;BLK2:
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x0)/HD(1,GPT,AC3F8911-9C92-4BE6-88E3-8AD520CDA20A)
+     BLK0: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002CFE0000000000)/SD(0x0)
+     BLK1: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x0)
+     BLK3: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x1)
+     BLK4: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x2)
+Press ESC in 5 seconds to skip startup.nsh or any other key to continue.Press ESC in 4 seconds to skip startup.nsh or any other key to continue.Press ESC in 3 seconds to skip startup.nsh or any other key to continue.Press ESC in 2 seconds to skip startup.nsh or any other key to continue.Press ESC in 1 seconds to skip startup.nsh or any other key to continue.
+Shell> ver
+UEFI Interactive Shell v2.2
+EDK II
+UEFI v2.70 (EDK II, 0x00010000)
+Shell>  0.55 map -v
+'0.55' is not recognized as an internal or external command, operable program, o
+r script file.
+Shell>  0.55 dh -p 9042a9de-23dc-4a38-96fb-7aded080516map -v
+'0.55' is not recognized as an internal or external command, operable program, o
+r script file.
+Shell> dh -p 9042a9de-23dc-4a38-96fb-7aded080516a
+Handle dump by protocol 'GraphicsOutput'
+AC: StdErr ConsoleOut SimpleTextOut DevicePath(..92E1-11EC-B51D-F42A7DCB925D)) G
+raphicsOutput(GraphicsOutput)
+6F: GraphicsOutput(GraphicsOutput) SimpleTextOut
+Shell> map -v
+Mapping table
+      FS0: Alias(s):HD1b:;BLK2:
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x0)/HD(1,GPT,AC3F8911-9C92-4BE6-88E3-8AD520CDA20A)
+         Handle:      [AE]
+         Media Type:  HardDisk
+         Removable:   No
+         Current Dir: FS0:
+     BLK0: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002CFE0000000000)/SD(0x0)
+         Handle:      [87]
+         Media Type:  Unknown
+         Removable:   No
+         Current Dir: BLK0:
+     BLK1: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x0)
+         Handle:      [8D]
+         Media Type:  Unknown
+         Removable:   No
+         Current Dir: BLK1:
+     BLK3: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x1)
+         Handle:      [8E]
+         Media Type:  Unknown
+         Removable:   No
+         Current Dir: BLK3:
+     BLK4: Alias(s):
+          VenHw(0D51905B-B77E-452A-A2C0-ECA0CC8D514A,00002EFE0000000000)/eMMC(0x
+0)/Ctrl(0x2)
+         Handle:      [8F]
+         Media Type:  Unknown
+         Removable:   No
+         Current Dir: BLK4:
+Shell> mode
+Available modes for console output device.
+  Col    80 Row    25  *
+Shell> memmap
+Type       Start            End              # Pages          Attributes
+Reserved   0000000000200000-00000000006FFFFF 0000000000000500 000000000000000E
+RT_Data    00000000007C0000-00000000007EFFFF 0000000000000030 800000000000000E
+Available  00000000007F0000-00000000083FFFFF 0000000000007C10 000000000000000E
+Reserved   0000000008400000-00000000093FFFFF 0000000000001000 000000000000000E
+Available  0000000009400000-000000003EB07FFF 0000000000035708 000000000000000E
+BS_Code    000000003EB08000-000000003EB4EFFF 0000000000000047 000000000000000E
+BS_Data    000000003EB4F000-000000003FFFFFFF 00000000000014B1 000000000000000E
+Available  0000000040000000-00000000EE2AFFFF 00000000000AE2B0 000000000000000E
+RT_Data    00000000EE2B0000-00000000EE34FFFF 00000000000000A0 800000000000000E
+Available  00000000EE350000-00000000EE352FFF 0000000000000003 000000000000000E
+LoaderCode 00000000EE353000-00000000EE46BFFF 0000000000000119 000000000000000E
+Available  00000000EE46C000-00000000EE4C9FFF 000000000000005E 000000000000000E
+BS_Data    00000000EE4CA000-00000000EE4ECFFF 0000000000000023 000000000000000E
+Available  00000000EE4ED000-00000000EE571FFF 0000000000000085 000000000000000E
+BS_Data    00000000EE572000-00000000EE69FFFF 000000000000012E 000000000000000E
+Available  00000000EE6A0000-00000000EE6ABFFF 000000000000000C 000000000000000E
+BS_Data    00000000EE6AC000-00000000EE6B0FFF 0000000000000005 000000000000000E
+Available  00000000EE6B1000-00000000EE6B1FFF 0000000000000001 000000000000000E
+BS_Data    00000000EE6B2000-00000000EE6E8FFF 0000000000000037 000000000000000E
+LoaderCode 00000000EE6E9000-00000000EE713FFF 000000000000002B 000000000000000E
+BS_Data    00000000EE714000-00000000EE73FFFF 000000000000002C 000000000000000E
+RT_Data    00000000EE740000-00000000EE75FFFF 0000000000000020 800000000000000E
+BS_Data    00000000EE760000-00000000EE7DFFFF 0000000000000080 000000000000000E
+RT_Data    00000000EE7E0000-00000000EE90FFFF 0000000000000130 800000000000000E
+BS_Data    00000000EE910000-00000000EE97FFFF 0000000000000070 000000000000000E
+Reserved   00000000EE980000-00000000EE9FFFFF 0000000000000080 000000000000000E
+BS_Data    00000000EEA00000-00000000EEA80FFF 0000000000000081 000000000000000E
+BS_Code    00000000EEA81000-00000000EEADCFFF 000000000000005C 000000000000000E
+BS_Data    00000000EEADD000-00000000EEB06FFF 000000000000002A 000000000000000E
+BS_Code    00000000EEB07000-00000000EEB1FFFF 0000000000000019 000000000000000E
+BS_Data    00000000EEB20000-00000000EEB48FFF 0000000000000029 000000000000000E
+BS_Code    00000000EEB49000-00000000EEB5DFFF 0000000000000015 000000000000000E
+BS_Data    00000000EEB5E000-00000000EEB65FFF 0000000000000008 000000000000000E
+BS_Code    00000000EEB66000-00000000EEB81FFF 000000000000001C 000000000000000E
+BS_Data    00000000EEB82000-00000000EEB87FFF 0000000000000006 000000000000000E
+BS_Code    00000000EEB88000-00000000EEBBFFFF 0000000000000038 000000000000000E
+BS_Data    00000000EEBC0000-00000000EEBCBFFF 000000000000000C 000000000000000E
+BS_Code    00000000EEBCC000-00000000EEBE3FFF 0000000000000018 000000000000000E
+BS_Data    00000000EEBE4000-00000000EEBF0FFF 000000000000000D 000000000000000E
+BS_Code    00000000EEBF1000-00000000EEC07FFF 0000000000000017 000000000000000E
+BS_Data    00000000EEC08000-00000000EEC0FFFF 0000000000000008 000000000000000E
+BS_Code    00000000EEC10000-00000000EEC1DFFF 000000000000000E 000000000000000E
+BS_Data    00000000EEC1E000-00000000EEC25FFF 0000000000000008 000000000000000E
+BS_Code    00000000EEC26000-00000000EEC32FFF 000000000000000D 000000000000000E
+BS_Data    00000000EEC33000-00000000EEC33FFF 0000000000000001 000000000000000E
+BS_Code    00000000EEC34000-00000000EEC39FFF 0000000000000006 000000000000000E
+BS_Data    00000000EEC3A000-00000000EEC40FFF 0000000000000007 000000000000000E
+BS_Code    00000000EEC41000-00000000EEC76FFF 0000000000000036 000000000000000E
+BS_Data    00000000EEC77000-00000000EEC80FFF 000000000000000A 000000000000000E
+BS_Code    00000000EEC81000-00000000EEC97FFF 0000000000000017 000000000000000E
+BS_Data    00000000EEC98000-00000000EEC99FFF 0000000000000002 000000000000000E
+BS_Code    00000000EEC9A000-00000000EECEAFFF 0000000000000051 000000000000000E
+BS_Data    00000000EECEB000-00000000EED32FFF 0000000000000048 000000000000000E
+BS_Code    00000000EED33000-00000000EED60FFF 000000000000002E 000000000000000E
+BS_Data    00000000EED61000-00000000EED67FFF 0000000000000007 000000000000000E
+BS_Code    00000000EED68000-00000000EED79FFF 0000000000000012 000000000000000E
+BS_Data    00000000EED7A000-00000000EEDC0FFF 0000000000000047 000000000000000E
+BS_Code    00000000EEDC1000-00000000EEDCFFFF 000000000000000F 000000000000000E
+RT_Code    00000000EEDD0000-00000000EEE4FFFF 0000000000000080 800000000000000E
+BS_Code    00000000EEE50000-00000000EEE5AFFF 000000000000000B 000000000000000E
+BS_Data    00000000EEE5B000-00000000EEE5EFFF 0000000000000004 000000000000000E
+BS_Code    00000000EEE5F000-00000000EEE71FFF 0000000000000013 000000000000000E
+BS_Data    00000000EEE72000-00000000EEE79FFF 0000000000000008 000000000000000E
+BS_Code    00000000EEE7A000-00000000EEE9CFFF 0000000000000023 000000000000000E
+BS_Data    00000000EEE9D000-00000000EEE9DFFF 0000000000000001 000000000000000E
+BS_Code    00000000EEE9E000-00000000EEECFFFF 0000000000000032 000000000000000E
+RT_Data    00000000EEED0000-00000000EEF1FFFF 0000000000000050 800000000000000E
+RT_Code    00000000EEF20000-00000000EEF6FFFF 0000000000000050 800000000000000E
+RT_Data    00000000EEF70000-00000000EEFAFFFF 0000000000000040 800000000000000E
+BS_Code    00000000EEFB0000-00000000EEFD0FFF 0000000000000021 000000000000000E
+BS_Data    00000000EEFD1000-00000000EEFD6FFF 0000000000000006 000000000000000E
+BS_Code    00000000EEFD7000-00000000EEFEFFFF 0000000000000019 000000000000000E
+RT_Code    00000000EEFF0000-00000000EF02FFFF 0000000000000040 800000000000000E
+RT_Data    00000000EF030000-00000000EF07FFFF 0000000000000050 800000000000000E
+RT_Code    00000000EF080000-00000000EF0CFFFF 0000000000000050 800000000000000E
+BS_Data    00000000EF0D0000-00000000EF0DAFFF 000000000000000B 000000000000000E
+BS_Code    00000000EF0DB000-00000000EF106FFF 000000000000002C 000000000000000E
+BS_Data    00000000EF107000-00000000EF114FFF 000000000000000E 000000000000000E
+BS_Code    00000000EF115000-00000000EF11FFFF 000000000000000B 000000000000000E
+RT_Code    00000000EF120000-00000000EF15FFFF 0000000000000040 800000000000000E
+RT_Data    00000000EF160000-00000000EF16FFFF 0000000000000010 800000000000000E
+BS_Data    00000000EF170000-00000000EF173FFF 0000000000000004 000000000000000E
+BS_Code    00000000EF174000-00000000EF179FFF 0000000000000006 000000000000000E
+BS_Data    00000000EF17A000-00000000EF18AFFF 0000000000000011 000000000000000E
+BS_Code    00000000EF18B000-00000000EF1A0FFF 0000000000000016 000000000000000E
+BS_Data    00000000EF1A1000-00000000EF1A7FFF 0000000000000007 000000000000000E
+BS_Code    00000000EF1A8000-00000000EF1AEFFF 0000000000000007 000000000000000E
+BS_Data    00000000EF1AF000-00000000EF1AFFFF 0000000000000001 000000000000000E
+RT_Data    00000000EF1B0000-00000000EF1FFFFF 0000000000000050 800000000000000E
+RT_Code    00000000EF200000-00000000EF24FFFF 0000000000000050 800000000000000E
+BS_Code    00000000EF250000-00000000EF273FFF 0000000000000024 000000000000000E
+BS_Data    00000000EF274000-00000000EF279FFF 0000000000000006 000000000000000E
+BS_Code    00000000EF27A000-00000000EF29FFFF 0000000000000026 000000000000000E
+RT_Code    00000000EF2A0000-00000000EF2DFFFF 0000000000000040 800000000000000E
+RT_Data    00000000EF2E0000-00000000EF32FFFF 0000000000000050 800000000000000E
+RT_Code    00000000EF330000-00000000EF37FFFF 0000000000000050 800000000000000E
+BS_Data    00000000EF380000-00000000EF383FFF 0000000000000004 000000000000000E
+BS_Code    00000000EF384000-00000000EF38EFFF 000000000000000B 000000000000000E
+BS_Data    00000000EF38F000-00000000EF38FFFF 0000000000000001 000000000000000E
+BS_Code    00000000EF390000-00000000EF3B6FFF 0000000000000027 000000000000000E
+BS_Data    00000000EF3B7000-00000000EF3B7FFF 0000000000000001 000000000000000E
+BS_Code    00000000EF3B8000-00000000EF3CCFFF 0000000000000015 000000000000000E
+BS_Data    00000000EF3CD000-00000000EF3CEFFF 0000000000000002 000000000000000E
+BS_Code    00000000EF3CF000-00000000EF3D3FFF 0000000000000005 000000000000000E
+ACPI_Recl  00000000EF3D4000-00000000EF3D4FFF 0000000000000001 000000000000000E
+BS_Data    00000000EF3D5000-00000000EF3D9FFF 0000000000000005 000000000000000E
+BS_Code    00000000EF3DA000-00000000EF3E2FFF 0000000000000009 000000000000000E
+BS_Data    00000000EF3E3000-00000000EF3ECFFF 000000000000000A 000000000000000E
+BS_Code    00000000EF3ED000-00000000EF3F1FFF 0000000000000005 000000000000000E
+BS_Data    00000000EF3F2000-00000000EFF80FFF 0000000000000B8F 000000000000000E
+BS_Code    00000000EFF81000-00000000EFF85FFF 0000000000000005 000000000000000E
+BS_Data    00000000EFF86000-00000000EFF8FFFF 000000000000000A 000000000000000E
+RT_Code    00000000EFF90000-00000000EFFAFFFF 0000000000000020 800000000000000E
+RT_Data    00000000EFFB0000-00000000EFFEFFFF 0000000000000040 800000000000000E
+Available  00000000EFFF0000-00000000EFFFEFFF 000000000000000F 000000000000000E
+BS_Data    00000000EFFFF000-00000000EFFFFFFF 0000000000000001 000000000000000E
+Available  0000000100000000-000000017FFFFFFF 0000000000080000 000000000000000E
+BS_Code    0000000180000000-0000000180023FFF 0000000000000024 000000000000000E
+Available  0000000180024000-00000003FBFFFFFF 000000000027BFDC 000000000000000E
+Reserved   00000003FC000000-00000003FC4FFFFF 0000000000000500 000000000000000E
+Available  00000003FC500000-00000003FFEFFFFF 0000000000003A00 000000000000000E
+Reserved   00000003FFF00000-00000003FFFFFFFF 0000000000000100 000000000000000E
+Available  0000000400000000-00000007FFFFFFFF 0000000000400000 000000000000000E
+MMIO       00000000FD7C0000-00000000FD7CFFFF 0000000000000010 8000000000000001
+MMIO       00000000FE2B0000-00000000FE2BFFFF 0000000000000010 8000000000000001
+  Reserved  :          7,040 Pages (28,835,840 Bytes)
+  LoaderCode:            324 Pages (1,327,104 Bytes)
+  LoaderData:              0 Pages (0 Bytes)
+  BS_Code   :          1,078 Pages (4,415,488 Bytes)
+  BS_Data   :          9,487 Pages (38,858,752 Bytes)
+  RT_Code   :            672 Pages (2,752,512 Bytes)
+  RT_Data   :          1,008 Pages (4,128,768 Bytes)
+  ACPI_Recl :              1 Pages (4,096 Bytes)
+  ACPI_NVS  :              0 Pages (0 Bytes)
+  MMIO      :             32 Pages (131,072 Bytes)
+  MMIO_Port :              0 Pages (0 Bytes)
+  PalCode   :              0 Pages (0 Bytes)
+  Unaccepted:              0 Pages (0 Bytes)
+  Available :      8,302,758 Pages (34,008,096,768 Bytes)
+  Persistent:              0 Pages (0 Bytes)
+              --------------
+Total Memory:         32,481 MB (34,059,583,488 Bytes)
+Shell>

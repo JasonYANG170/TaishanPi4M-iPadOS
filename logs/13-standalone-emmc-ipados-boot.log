@@ -1,0 +1,864 @@
+[Bds]BdsWait(3)..Zzzz...
+[Bds]BdsWait(2)..Zzzz...
+[Bds]BdsWait(1)..Zzzz...
+[Bds]Exit the waiting!
+[Bds]Stop Hotkey Service!
+[Bds]UnregisterKeyNotify: 000C/0000 Success
+[Bds]UnregisterKeyNotify: 0017/0000 Success
+[Bds]UnregisterKeyNotify: 000B/0000 Success
+[Bds]UnregisterKeyNotify: 000E/0000 Success
+[Bds]UnregisterKeyNotify: 0000/000D Success
+RK3588NotifyReadyToBoot: called. Configure CPU voltages once.
+MtlSendMessage ringing doorbell 0x82000010 with message header 0x00005006 length 0x00000008
+MtlSendMessage ringing doorbell 0x82000010 with message header 0x00005006 length 0x00000008
+Couldn't locate gRk860xRegulatorProtocolGuid. Status=Not Found
+MtlSendMessage ringing doorbell 0x82000010 with message header 0x00005006 length 0x00000008
+Couldn't locate gRk860xRegulatorProtocolGuid. Status=Not Found
+FvbDiskNvDumpHandler: NV disk device not found (yet?)
+Memory  Previous  Current    Next   
+ Type    Pages     Pages     Pages  
+======  ========  ========  ========
+  09    00000000  00000001  00000004
+  0A    00000000  00000000  00000000
+  00    00000000  00000080  000000A0
+  06    00000032  00000A00  00000C80
+  05    00000014  00000280  00000320
+Memory Type Information settings change.
+[Bds]Booting UniXNU
+[Bds] Expand MemoryMapped(0xB,0x3EA9F000,0x3F53843F)/FvFile(9B665204-A133-47A2-9396-9E2B370A4E25) -> MemoryMapped(0xB,0x3EA9F000,0x3F53843F)/FvFile(9B665204-A133-47A2-9396-9E2B370A4E25)
+add-symbol-file /mnt/tspi4m-armbian-main/src/edk2-tspi-4m/edk2-rk3588/workspace/Build/TaishanPi4MUniXNURamDisk/DEBUG_GCC/AARCH64/UniXNUPkg/Application/UniXNU/UniXNU/DEBUG/UniXNU.dll 0xEDAF5000
+Loading driver at 0x000EDAF4000 EntryPoint=0x000EDAFF560 UniXNU.efi
+FvbDiskNvDumpHandler: NV disk device not found (yet?)
+UNIXNU: UniXNU 0.1.0 starting 
+as firmware boot option, firmware EDK II rev 0x10000
+UNIXNU: UniXNU 0.1.0 starting as firmware boot option, firmware EDK II rev 0x10000
+FSOpen: Open '\EFI\UniXNU\unixnu.toml' Success
+UNIXNU: config: loaded \EFI\UniXNU\unixnu.toml
+UNIXNU: config: loaded \EFI\UniXNU\unixnu.toml
+UNIXNU: config: 3 entries, 0 drivers, 0 dt patches, 0 acpi tables, 0 slices, 0 kits loaded, 0 skippe
+d
+UNIXNU: config: 3 entries, 0 drivers, 0 dt patches, 0 acpi tables, 0 slices, 0 kits loaded, 0 skipped
+UNIXNU: ui: graphics 1920x1080, scale 2, landscape layout, default theme
+UNIXNU: ui: graphics 1920x1080, scale 2, landscape layout, default theme
+UNIXNU: menu: shown 3 entries, default 0 'xnu', timeout 3000 ms, input yes, rotate 0 ms
+UNIXNU: menu: shown 3 entries, default 0 'xnu', timeout 3000 ms, input yes, rotate 0 ms
+UNIXNU: menu: timeout, booting default 0
+UNIXNU: menu: timeout, booting default 0
+UNIXNU: boot: entry 'xnu' (UniXNU Taishan Pi 4M (iPadOS 17.7.11))
+UNIXNU: boot: entry 'xnu' (UniXNU Taishan Pi 4M (iPadOS 17.7.11))
+FSOpen: Open '\EFI\UniXNU\Payloads\scratch-data.img' Success
+UNIXNU: xnu: handing off 0 staged kext(s) to loader
+UNIXNU: xnu: handing off 0 staged kext(s) to loader
+FSOpen: Open '\EFI\UniXNU\Payloads\kernel.macho' Success
+FSOpen: Open '\EFI\UniXNU\Payloads\kernel.macho.adt' Success
+FSOpen: Open '\EFI\UniXNU\Payloads\kernel.macho.trustcache' Success
+FSOpen: Open '\EFI\UniXNU\Payloads\kernel.macho.gpuaddon' Success
+DARWINBOOT: ARM64 va=0xFFFFFFF00427C000 pa=0x18027C000 args=0x184480000 entry=0x1834725B8 owned=0xF8
+000000
+DARWINBOOT: video base=0xEE070000 display=1 row=7680 width=1920 height=1080 depth=32
+DARWINBOOT: command line: -v serial=1 debug=0x10014e sheng-smp=1 armcpu-self-ipi=1 armcpu-mmio-sgi=0
+ cpumask=31 sched-slowcpus=240 offline-apfs-load=1 offline-mobile-graphics-load=1 emmc=4 emmc-root-t
+rust=1 emmc-data-ram=1 emmc-data-persist=1 sd=0 sd-data-seed=1 sd-ps=300 sd-exit=1 sd-watchdog=15 no
+-lc=1 offline-legacyDARWINBOOT: inputs validated; exiting boot services
+?DARWINBOOT: hand-off to the kernel
+
+kernel   va 0xFFFFFFF00427C000  pa 0x18027C000
+entry    pa 0x1834725B8
+args     pa 0x184480000  window 0xF8000000 bytes
+video    base 0xEE070000  1920x1080  row 7680 bytes  32 bpp
+entry words 140006B1 00000000 00000000 00000000
+CurrentEL 1  SCTLR_EL1 0x30D0180D  TCR_EL1 0x280803518
+ID_AA64MMFR0_EL1 0x101122  (PARange 2, 4 KiB granule supported)
+ID_AA64PFR0_EL1  0x11112222
+
+Exiting boot services. A green square in the bottom-right
+corner marks the loader handoff before the kernel branch.
+ExitBootServices: Booting Unknown OS at 0xEEA9B000
+XhcClearBiosOwnership: called to clear BIOS ownership
+XhcClearBiosOwnership: called to clear BIOS ownership
+XhcClearBiosOwnership: called to clear BIOS ownership
+Darwin Kernel Version 23.6.0: Thu Dec 10 19:49:47 UTC 2026; :ios-obj/DEVELOPMENT_ARM64_BCM2837
+pmap_startup() init/release time: 177491 microsec
+pmap_startup() delayed init/release of 0 pages
+vm_page_bootstrap: 976016 free pages, 39792 wired pages, (up to 0 of which are delayed free)
+VM boostrap: 51 maps, 153 entries and 128 holes available
+Maximum number of VM swap files: 5
+zone_meta               : 0xfffffff10a800000 - 0xfffffff111379000 (107M)
+compressor              : 0xfffffff111379000 - 0xfffffff231380000 (4608M)
+zones                   : 0xfffffff231380000 - 0xfffffff831380000 (24G)
+gIOKitPageableFixed1    : 0xfffffff831380000 - 0xfffffff837380000 (96M)
+bufferhdr               : 0xfffffff837380000 - 0xfffffff837b04000 (7M)
+ipc_kernel_map          : 0xfffffff837b04000 - 0xfffffff839b04000 (32M)
+gIOKitPageableFixed3    : 0xfffffff839b04000 - 0xfffffff83fb04000 (96M)
+gIOKitPageableFixed0    : 0xfffffff83fb04000 - 0xfffffff845b04000 (96M)
+ipc_kernel_copy_map     : 0xfffffff845b04000 - 0xfffffff846304000 (8M)
+mb                      : 0xfffffff846304000 - 0xfffffff84a304000 (64M)
+bsd_pageable            : 0xfffffff84a304000 - 0xfffffff84b3c6000 (16M)
+kmem_sprayqtn_range     : 0xfffffff84b3c6000 - 0xfffffff8c441a000 (1936M)
+kmem_ptr_range_meta     : 0xfffffff8c441a000 - 0xfffffff8c44cb000 (708K)
+kmem_ptr_range          : 0xfffffff8c44cb000 - 0xfffffff9afc8b000 (3767M)
+kmem_data_range         : 0xfffffff9afc8b000 - 0xfffffffbf95fc000 (9G)
+io_submap               : 0xfffffffbf95fc000 - 0xfffffffbf9dfc000 (8M)
+gIOKitPageableFixed2    : 0xfffffffbf9dfc000 - 0xfffffffbffdfc000 (96M)
+kmem_large_ranges[1]    : 0 - 0 (0B)
+kmem_large_ranges[2]    : 0 - 0 (0B)
+kmem_large_ranges[3]    : 0 - 0 (0B)
+kmem_large_ranges[4]    : 0xfffffff85a5d0800 - 0xfffffff8c441a000 (1694M)
+kmem_large_ranges[5]    : 0xfffffff9f8fb9200 - 0xfffffffbf95fc000 (8G)
+"vm_compressor_mode" is 8
+mapping deprecated VM_PAGER_FREEZER_DEFAULT to VM_PAGER_FREEZER_COMPRESSOR_NO_SWAP
+Unable to find vm tag  for btlog
+zone_init: pgzalloc  0xfffffff231380000:0xfffffff231b11000 (7M) [968 slots]
+zone_init: map VM    0xfffffff231b11000:0xfffffff318054000 (3685M)
+zone_init: map RO    0xfffffff318054000:0xfffffff364cc0000 (1228M)
+zone_init: map GEN0  0xfffffff364cc0000:0xfffffff44b204000 (3685M)
+zone_init: map GEN1  0xfffffff44b204000:0xfffffff531748000 (3685M)
+zone_init: map GEN2  0xfffffff531748000:0xfffffff617c8c000 (3685M)
+zone_init: map GEN3  0xfffffff617c8c000:0xfffffff6fe1d0000 (3685M)
+zone_init: map DATA  0xfffffff6fe1d0000:0xfffffff831380000 (4913M)
+zone_init: metadata  0xfffffff10a810000:0xfffffff110810000 (96M)
+zone_init: metabits  0xfffffff110810000:0xfffffff111369000 (11M)
+zone_init: extra     0:0 (0B)
+VM bootstrap done: 39 maps, 112 entries and 117 holes left
+Firehose configured: 16 chunks, 8 io pages
+Long logs support configured: size: 16384
+OSLog stream configured: stream: 8192 bytes, cache: 2112 bytes
+OSLog stream verification: 0
+Log queues configured: slot count: 40, per-slot size: 32768, total size: 1310720
+standard timeslicing quantum is 10000 us
+standard background quantum is 2500 us
+mig_table_max_displ = 54 mach_kobj_count = 372
+Serial requested, consistent debug disabled or debug boot arg not present, configuring debugging over serial
+iBoot version: 
+iBoot Stage 2 version: 
+IONVRAM.cpp:initImageFormat:1433 - NVRAM size is 8192 bytes
+IONVRAM.cpp:getNVRAMProperties:1244 - _bankSize=0x2000, _bankCount=0x1, _currentBank=0
+IONVRAMCHRPHandler.cpp:unserializeImage:479 - NVRAM : commonPartitionOffset - 0x30, commonPartitionSize - 0x800, systemPartitionOffset - 0xffffffff, systemPartitionSize - 0
+lockdown_mode: lockdown mode in nvram is off
+Darwin Image4 Validator Version 6.3.0: Fri Jul 11 17:30:14 PDT 2025; root:AppleImage4-257.140.2~280/AppleImage4/RELEASE_ARM64
+calling mpo_policy_init for AppleImage4
+Security policy loaded: AppleImage4 hooks (AppleImage4)
+AppleImage4: no legacy blob present
+AppleImage4: magazine[pdmg]: failed to read nonce slot data: 2
+AppleImage4: magazine[cptx]: failed to read nonce slot data: 2
+AppleImage4: magazine[dvdi]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1bt]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ab]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1gn]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1sm]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ep]: failed to read nonce slot data: 2
+AppleImage4: root power domain not yet available: 19
+AMFI: queried model name from device tree: iPad7,1
+calling mpo_policy_init for AMFI
+Security policy loaded: Apple Mobile File Integrity (AMFI)
+AMFI: Booted in a VM
+calling mpo_policy_init for Sandbox
+Security policy loaded: Seatbelt sandbox policy (Sandbox)
+attempting to load 3 external trust cache modules
+loaded external trust cache module: 0
+loaded external trust cache module: 1
+loaded external trust cache module: 2
+completed loading external trust cache modules
+No POST boot-arg set.
+AppleARMBootPerf: Error: profile handoff region not found (1)
+AppleARMBootPerf: Error: failed to publish profile data (1)
+AppleARMSFRManifest: Starting
+AppleARMSFRManifest: Error: Failed to open reg-entry /chosen/secure-boot-hashes
+AppleARMSFRManifest: Error: Failed to find property boot-manifest-hash
+AppleARMSFRManifest: Error: Failed to find manifest hash
+AppleARMSFRManifest: Error: Failed to locate manifest information
+AppleARMSFRManifest: Error: Failed to find entry /chosen/iBoot
+AppleARMSFRManifest: Error: Failed to publish sfr manifest
+virtual bool CoreAnalyticsHub::start(IOService *)::139:CoreAnalyticsHub start
+Registered CoreAnalyticsHub functions with xnu.virtual bool CoreAnalyticsHub::start(IOService *)::218:CoreAnalyticsHub start completed
+Copyright (c) 1982, 1986, 1989, 1991, 1993
+	The Regents of the University of California. All rights reserved.
+
+MAC Framework successfully initialized
+using 16384 buffer headers and 10240 cluster IO buffer headers
+ktriage_register_subsystem_strings: set subsystem 8 strings
+apfs_module_start:3232: load: com.apple.filesystems.apfs, v2236.140.6, apfs-2236.140.6, 2025/07/11
+ktriage_register_subsystem_strings: set subsystem 7 strings
+opi5: display probe: stage 3 meta 0 init 1 size 0x2ef8 parent 1 probe 0 start 0 dt 0
+opi5: display probe: IOSurface kext -1 found 0 video 0+0 gop map 0 0x0
+opi5: display probe: powered 4294967295/4294967295 dims 0x0 unit -1/0 pm 0/-1
+mbinit: done [64 MB total pool size, (64/0) split]
+dlil_init: Waiting for all the create dlil kernel threads to get scheduled at least once.
+NativeEmmc: emmc regs phys 0xfe2e0000 length 0x10000
+NativeEmmc[firmware state]: version=0x0005 caps=0x226dc881/0x08000007 present=0x03f700f0 host-ctrl=0x20 power=0x0d clock=0x0007 timeout=0x0e host-ctrl2=0x1487 (v4=1)
+NativeEmmc[firmware state]: int-status=0x00000100 int-enable=0xffff7fff signal-enable=0x00000000 auto-cmd=0x0000 arg=0x191f0002 dma/count32=0x00000001 blk-size=0x7200 blk-count=0x0000
+NativeEmmc[firmware state]: dwcmshc area1=0x500 emmc-control=0x000d dll-ctrl=0x00050201 rxclk=0x08000000 txclk=0x29000009 strbin=0x09000003 cmdout=0x39000008 misc=0x00000000
+NativeEmmc: CMD13 rca=1 status=0x00000900 state=4
+NativeEmmc: GPT disk a26df16e-b5b1-481b-9d2d-a4b3cc62b5f3: my=1 alt=488570879 (488570880 blocks, 238560 MiB) usable 34..488570846, 128 x 128 entries at 2; header crc ok, entries crc ok
+NativeEmmc: gpt[0] "STEAMOS_BOOT" lba 32768-1081343 (512 MiB) type 0fc63daf-8483-4772-8e79-3d69d8477de4
+NativeEmmc: gpt[1] "STEAMOS_ROOT" lba 1081344-30441471 (14336 MiB) type b921b045-1df0-41c3-af44-4c6f280d3fae
+NativeEmmc: gpt[2] "STEAMOS_HOME" lba 30441472-421460991 (190927 MiB) type 933ac7e1-2eb4-4f13-b844-0e14e2aef915
+NativeEmmc: gpt[3] "userdata" lba 421462016-488570846 (32767 MiB) type ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
+NativeEmmc: 4 partitions
+NativeEmmc: userdata head lba 421462016: 53 48 4e 47 52 4f 4f 54 01 00 00 00 02 00 00 00 00 00 40 2f 02 00 00 00 4f 53 00 00 00 00 00 00 
+NativeEmmc: userdata starts with "SHNGROOT" (an UniXNU root image starts with SHNGROOT)
+NativeEmmc: userdata +1024 lba 421462018: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+NativeEmmc: probe 1024 blocks of userdata, one block per command, twice: crc32 0x7d2d9b24 / 0x7d2d9b24 (stable), 198205 us / 198163 us = 2583 KiB/s
+NativeEmmc: probe 1024 blocks of userdata in runs of 128 blocks: read, crc32 0x7d2d9b24 (same as single blocks), 51451 us = 9951 KiB/s; next range read 51442 us = 9952 KiB/s, 0 failed runs
+NativeEmmc: multi-block reads ON
+vm_page_find_contiguous(num=17,low=1048575): found 0 pages at 0xffffffff000...scanned 1 pages...  yielded 0 times...  dumped run 0 times... stole 0 pages... stole 0 compressed pages... wired count is 43850
+vm_page_find_contiguous: zone_gc called... wired count is 43850
+vm_page_find_contiguous(num=17,low=1048575): found 0 pages at 0xffffffff000...scanned 1 pages...  yielded 0 times...  dumped run 0 times... stole 0 pages... stole 0 compressed pages... wired count is 43850
+NativeSd: mode sd=0
+NativeEmmc: pmgr-nub: published an original ApplePMGRNub without provider (AMFI reads 0xffffffff from it)
+dlil_init: All the created dlil kernel threads have been scheduled at least once. Proceeding.
+AMFI: Enabling developer mode since protected data is not available
+com.apple.AppleFSCompressionTypeZlib kmod start
+IOCPUInterruptController: not registry member at registerService()
+vm_page_find_contiguous: zone_gc called... wired count is 44213
+NativeEmmc: dma: low-4G bounce window at bus 0x62100000, kernel 0xfffffffbf95fc000, 69632 bytes (write-combining NC)
+com.apple.AppleFSCompressionTypeZlib load succeeded
+Setting up notifier for CoreAnalyticsHub
+install_apfs_vfs_fs:8248: apfs: speculative telemetry feature ENABLED by boot-arg
+apfs_sysctl_register:1407: done registering sysctls.
+opi5: hid: IOHIDFamily 0 IOHIDEventDriver 0 IOHIDResource found
+AppleImage4: magazine[cptx]: magazine data cannot be written: 30
+AppleImage4: magazine[zine]: magazine write failed; may be expected: 30
+[System Event] [454684840] [INFO] [Subsystem: nvram] [Event: sync] triggered
+IONVRAMCHRPHandler.cpp:serializeVariables:615 - No _nvramController
+IONVRAMCHRPHandler.cpp:sync:894 - serializeVariables failed, ret=0xe00002d8[System Event] [454685715] [INFO] [Subsystem: nvram] [Event: sync] completed with ret=e00002d8
+opi5: hid: inject: armed, mode 2, digitizer 1, 21 samples x 20 ms
+evb10: hid: input device 0xfffffff617cee400 init 1 attach 1 start 1
+opi5: hid: kernel pointer personality 1
+NativeHidInput:0x100000166 open by IOHIDEventDriver:0x10000016a (0x0)
+opi5: hid: mouse device 0xfffffff617cee600 start 1
+opi5: reset: CRU GLB_RST_ST 0 (GLB_SRST_FST 0 SND 0)
+mali: Mali-G610 bring-up, level 8
+opi5: usb: VBUS_EN GPIO3_B7 high (dr_l 0x8000 ddr_l 0x8000)
+mali: gpll 1188000 kHz (locked 1; con 0xc6 0x42 0, status 0x9400)
+mali: cpll 1500000 kHz (locked 1; con 0xfa 0x42 0, status 0xa000)
+mali: aupll 786431 kHz (locked 1; con 0x106 0x82 0xffff24dd, status 0xa400)
+mali: npll 850000 kHz (locked 1; con 0x1a9 0x83 0, status 0xa400)
+mali: v0pll 1188000 kHz (locked 1; con 0xc6 0x42 0, status 0x9400)
+mali: clocks before: sel158 0x1f80 gate66 0x4
+mali: clocks now:    sel158 0x1f01 gate66 0x4 (gpll / 2 = 594000 kHz)
+mali: clk_gpu_stacks: sel159 0 before, 0 now (divider 0 = clk_gpu_src / 1)
+mali: power domain 12 is off (pwr 0xfff9 repair 0xffff8001 idle 0xfff ack 0xfff), turning it on
+NativeHidInput:0x100000169 open by IOHIDEventDriver:0x10000016e (0x0)
+mali: power domain 12 is on (pwr 0xfff8 repair 0xffff8003 idle 0xffe ack 0xffe)
+mali: GPU_ID 0xa8670005 = arch 10.8.6 product 7 version 0.0 status 5 (Mali-G610)
+mali: L2 features 0x7120306 core 0 tiler 0x809 mem 0x301 mmu 0x2830 (va 48 bits, pa 40 bits) as present 0xff csf id 0x40a0412
+mali: present: shader 0x50005 tiler 0x1 l2 0x1 stack 0x55; threads 2048 features 0x4010000; coherency features 0
+mali: MCU control 0 status 0, GPU status 0, irq raw 0x100
+mali: soft reset done
+mali: GPU_ID 0xa8670005 = arch 10.8.6 product 7 version 0.0 status 5 (Mali-G610)
+mali: L2 features 0x7120306 core 0 tiler 0x809 mem 0x301 mmu 0x2830 (va 48 bits, pa 40 bits) as present 0xff csf id 0x40a0412
+mali: present: shader 0x50005 tiler 0x1 l2 0x1 stack 0x55; threads 2048 features 0x4010000; coherency features 0
+mali: MCU control 0 status 0, GPU status 0, irq raw 0
+mali: L2 power-up worked (ready 0x1 trans 0, irq raw 0x600)
+mali: noc gpu m0 0xfdf35000: id 0x429d0004 rev 0x3c9d4e00 prio 0x80000000 mode 0x3 bw 0x12d sat 0x40 ext 0 | 0xf8d9cd11 0x3c9d4e00 0xff 0 0 0 0 0 (+0x80..+0x9c)
+mali: noc gpu m1 0xfdf35200: id 0xe209d804 rev 0x3c9d4e00 prio 0x80000000 mode 0x3 bw 0x12d sat 0x40 ext 0 | 0x1e592611 0x3c9d4e00 0xff 0 0 0 0 0 (+0x80..+0x9c)
+mali: noc gpu m2 0xfdf35400: id 0xbedbc404 rev 0x3c9d4e00 prio 0x80000000 mode 0x3 bw 0x12d sat 0x40 ext 0 | 0x5759311 0x3c9d4e00 0xff 0 0 0 0 0 (+0x80..+0x9c)
+mali: noc gpu m3 0xfdf35600: id 0x10a18c04 rev 0x3c9d4e00 prio 0x80000000 mode 0x3 bw 0x12d sat 0x40 ext 0 | 0x71602211 0x3c9d4e00 0xff 0 0 0 0 0 (+0x80..+0x9c)
+mali: clock probe: 12484026 GPU cycles in 21017 us = 593 MHz (timestamp register 01b253646)
+NativeEmmc: probe 1024 blocks of userdata by DMA: read, crc32 0x7d2d9b24 (same as single blocks), 16848 us = 30389 KiB/s; another range read 16149 us = 31704 KiB/s, 0 failed DMA runs, 2048 blocks by DMA
+NativeEmmc: DMA reads ON
+NativeEmmc: root image at block 421462016: 2 windows, 9382658048 bytes of 34359721472
+NativeEmmc:   window "OS" offset 0x100000 size 6077580800 bytes (5796 MiB)
+NativeEmmc:   window "SystemOS" offset 0x16a600000 size 3303014400 bytes (3150 MiB)
+NativeEmmc: publication order: SystemOS OS
+NativeEmmc: boot-manifest-hash published in /chosen: 866c504d78e601fd8ec6544e70d60e137bf4bece7f2c0108a4b675bb0a5820e957c889a25d88eed0703035cb0a372bd6 (domain EmmcRootImage.OwnerBootSet.v1)
+NativeEmmc: 6187 blocks read, 2117 commands, 0 retries, 0 recoveries, 0 failures, 0 host resets, 440837 us
+NativeEmmc: original IOBlockStorageDevice: class size 0x90 (expect 0x90), IOService 0x88 (expect 0x88), parent link ok
+NativeEmmc: data-ram: RAMDisk physical 0x184485000, 17887232 bytes, at 0xfffffff008485000; header 6aa8e336 7d947a26 (NXSB at +32: 4e585342)
+NativeEmmc: data: window lba 480180191..488570846 (4097 MiB: 1 MiB header + 4096 MiB container of 4096-byte blocks), root image ends at 439787520
+opi5: usb: ehci0 caplen=16 hciVer=0x100 hcsparams=0x1111 cmd=0x80b00 sts=0x1004 cf=0
+NativeEmmc: published SystemOS: lba 433336320 + 6451200 blocks (3150 MiB), read-only
+NativeEmmcBlock[SystemOS]: read #0 lba 0 count 1
+NativeEmmcBlock[SystemOS]: read #1 lba 0 count 1
+NativeEmmcBlock[SystemOS]: read #2 lba 0 count 3
+NativeEmmcBlock[SystemOS]: read #3 lba 0 count 1
+NativeEmmcBlock[SystemOS]: read #4 lba 1 count 1
+NativeEmmcBlock[SystemOS]: read #5 lba 0 count 8
+NativeEmmcBlock[SystemOS]: read #6 lba 0 count 8
+NativeEmmcBlock[SystemOS]: read #7 lba 0 count 8
+NativeEmmcBlock[SystemOS]: read #8 lba 8 count 8
+dev_init:303: disk0 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk0 device_handle block size 4096 block count 806400 features 0 internal 
+NativeEmmcBlock[SystemOS]: read #9 lba 0 count 8
+nx_mount:1275: disk0 initializing cache w/hash_size 4096 and cache size 10064
+NativeEmmcBlock[SystemOS]: read #10 lba 6237072 count 8
+NativeEmmcBlock[SystemOS]: read #11 lba 6237080 count 8
+NativeEmmcBlock[SystemOS]: read #12 lba 6237088 count 8
+NativeEmmcBlock[SystemOS]: read #13 lba 6237096 count 8
+NativeEmmcBlock[SystemOS]: read #14 lba 6237104 count 8
+NativeEmmcBlock[SystemOS]: read #15 lba 6237112 count 8
+NativeEmmcBlock[SystemOS]: read #16 lba 6237120 count 8
+NativeEmmcBlock[SystemOS]: read #17 lba 6237128 count 8
+NativeEmmcBlock[SystemOS]: read #18 lba 6237136 count 8
+NativeEmmcBlock[SystemOS]: read #19 lba 6237144 count 8
+NativeEmmcBlock[SystemOS]: read #20 lba 6237152 count 8
+NativeEmmcBlock[SystemOS]: read #21 lba 6237160 count 8
+NativeEmmcBlock[SystemOS]: read #22 lba 6237168 count 8
+NativeEmmcBlock[SystemOS]: read #23 lba 6237176 count 8
+NativeEmmcBlock[SystemOS]: read #24 lba 6237184 count 8
+opi5: usb: ehci0 portsc0=0x2000 -> 0x3000 (port power on)
+vm_page_find_contiguous(num=2,low=1048575): found 0 pages at 0xffffffff000...scanned 1 pages...  yielded 0 times...  dumped run 0 times... stole 0 pages... stole 0 compressed pages... wired count is 44359
+vm_page_find_contiguous: zone_gc called... wired count is 44359
+vm_page_find_contiguous(num=2,low=1048575): found 0 pages at 0xffffffff000...scanned 1 pages...  yielded 0 times...  dumped run 0 times... stole 0 pages... stole 0 compressed pages... wired count is 44359
+vm_page_find_contiguous: zone_gc called... wired count is 44342
+opi5: usb: ohci0 dma pool at bus 0x62000000 (bounce, non-cacheable)
+opi5: usb: ohci0 as the firmware left it: rev=0x10 ctrl=0x37 cmd=0 intsts=0x42 rhA=0x2001201 rhB=0x20000 rhSt=0 p0=0x100 p1=0
+NativeEmmcBlock[SystemOS]: read #25 lba 6237192 count 8
+NativeEmmcBlock[SystemOS]: read #26 lba 6237200 count 8
+NativeEmmcBlock[SystemOS]: read #27 lba 6237208 count 8
+NativeEmmcBlock[SystemOS]: read #28 lba 6237216 count 8
+NativeEmmcBlock[SystemOS]: read #29 lba 6237224 count 8
+NativeEmmcBlock[SystemOS]: read #30 lba 6237232 count 8
+NativeEmmcBlock[SystemOS]: read #31 lba 6237240 count 8
+NativeEmmcBlock[SystemOS]: read #32 lba 6237248 count 8
+NativeEmmcBlock[SystemOS]: read #33 lba 6237256 count 8
+NativeEmmcBlock[SystemOS]: read #34 lba 6237264 count 8
+NativeEmmcBlock[SystemOS]: read #35 lba 6237272 count 8
+NativeEmmcBlock[SystemOS]: read #36 lba 6237280 count 8
+NativeEmmcBlock[SystemOS]: read #37 lba 6237288 count 8
+NativeEmmcBlock[SystemOS]: read #38 lba 6237296 count 8
+NativeEmmcBlock[SystemOS]: read #39 lba 6237304 count 8
+NativeEmmcBlock[SystemOS]: read #40 lba 6237312 count 8
+NativeEmmcBlock[SystemOS]: read #41 lba 6237320 count 8
+NativeEmmcBlock[SystemOS]: read #42 lba 6237328 count 8
+NativeEmmcBlock[SystemOS]: read #43 lba 6237336 count 8
+NativeEmmcBlock[SystemOS]: read #44 lba 6237344 count 8
+NativeEmmcBlock[SystemOS]: read #45 lba 6237352 count 8
+NativeEmmcBlock[SystemOS]: read #46 lba 6237144 count 8
+NativeEmmcBlock[SystemOS]: read #47 lba 6237136 count 8
+nx_mount:1617: disk0 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk0 stable checkpoint indices: desc 8 data 16
+import_iboot_forwarded_roothash:3491: importing root hash (basesystem ? 0)...
+opi5: usb: ohci0 started: rev=0x10 ctrl=0x97 cmd=0 intsts=0x4 rhA=0x2001201 rhB=0x20000 rhSt=0 p0=0x10101 p1=0
+opi5: usb: ehci1 caplen=16 hciVer=0x100 hcsparams=0x1111 cmd=0x80b00 sts=0x1004 cf=0
+apfs_extract_root_hash_arm:13275: could not retrieve system-volume-auth-blob from device tree
+import_iboot_forwarded_roothash:3496: apfs_extract_root_hash_and_manifest failed with error: No such file or directory (2)
+opi5: usb: ehci1 portsc0=0x2000 -> 0x3000 (port power on)
+vm_page_find_contiguous(num=2,low=1048575): found 0 pages at 0xffffffff000...scanned 1 pages...  yielded 0 times...  dumped run 0 times... stole 0 pages... stole 0 compressed pages... wired count is 60808
+vm_page_find_contiguous: zone_gc called... wired count is 60808
+vm_page_find_contiguous(num=2,low=1048575): found 0 pages at 0xffffffff000...scanned 1 pages...  yielded 0 times...  dumped run 0 times... stole 0 pages... stole 0 compressed pages... wired count is 60808
+vm_page_find_contiguous: zone_gc called... wired count is 60762
+opi5: usb: ohci1 dma pool at bus 0x62010000 (bounce, non-cacheable)
+opi5: usb: ohci1 as the firmware left it: rev=0x10 ctrl=0x37 cmd=0 intsts=0 rhA=0x2001201 rhB=0x20000 rhSt=0 p0=0x100 p1=0
+mali: CPU memory: fill 23526 MB/s, copy 10357 MB/s (32 MiB, cached)
+opi5: usb: ohci1 started: rev=0x10 ctrl=0x97 cmd=0 intsts=0x4 rhA=0x2001201 rhB=0x20000 rhSt=0 p0=0x10101 p1=0
+opi5: usb: waiting for devices (mode 5)
+NativeEmmc: data: header: version 1 state 2, 8388608 blocks, seed crc 0xf2a58788, formatted 1 times
+NativeEmmc: original IOBlockStorageDevice: class size 0x90 (expect 0x90), IOService 0x88 (expect 0x88), parent link ok
+NativeEmmc: published Data: lba 480182239 + 8388608 blocks (4096 MiB), WRITABLE
+dev_init:303: disk2 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk2 device_handle block size 4096 block count 1048576 features 0 internal 
+nx_mount:1275: disk2 initializing cache w/hash_size 4096 and cache size 10064
+opi5: usb: ohci0 port 0: full speed device, status 0x10103
+nx_mount:1617: disk2 checkpoint search: largest xid 1038, best xid 1038 @ 10
+nx_mount:1619: disk2 reloading after unclean unmount, checkpoint xid 1038, superblock xid 590
+nx_mount:1644: disk2 stable checkpoint indices: desc 9 data 2105
+opi5: usb: ohci0 device vid 0x46d pid 0xc095 class 0 mps0 64
+opi5: usb: ohci0 configuration 84 bytes: boot keyboard yes (iface 1 ep 2 mps 16), boot mouse yes (iface 0 ep 1 mps 16)
+opi5: usb: ohci0 mouse report descriptor 83 bytes: 05 01 09 02 a1 01 09 01 a1 00 95 10 75 01 15 00 25 01 05 09 19 01 29 10 81 02 95 02 75 10 16 01 80 26 ff 7f 05 01 09 30 ...
+opi5: usb: ohci0 mouse report protocol: id -1, 13 bytes, buttons@0/3 x@16/16 y@32/16 wheel@48/8
+opi5: usb: ohci0 HID polling started (keyboard 1, mouse 1)
+opi5: usb: ohci1 port 0: full speed device, status 0x10103
+opi5: usb: ohci1 device vid 0x1a86 pid 0x8091 class 9 mps0 64
+opi5: usb: ohci1 a hub: not supported, ignoring port until unplugged
+opi5: usb: ohci1 enumeration failed (try 1)
+evb10: hid: digitizer properties published on the event service 0xfffffff5315ba6a0
+opi5: hid: inject: unlock deferred (waiting backboardd/swap): backboardd 0 swap 0 at t+1 s
+mali: buffer pool: 256 granules of 2 MiB (512 MiB) of 2 MiB aligned physical memory
+mali: M0 done
+mali: firmware: header 0.3, 278528 bytes, entries end at 968
+mali: section  0: va 0x0400000-0x0410000 flags 0x00000009 (r-- cached) data 124 B -> pa 0x1aba40000
+mali: section  1: va 0x0410000-0x0420000 flags 0x00000009 (r-- cached) data 4980 B -> pa 0x1aba50000
+mali: section  2: va 000000000-0x0010000 flags 0x00000009 (r-- cached) data 124 B -> pa 0x1aba60000
+mali: section  3: va 0x0800000-0x0820000 flags 0x0000000d (r-x cached) data 80496 B -> pa 0x1aba70000
+mali: section  4: va 0x2000000-0x2040000 flags 0x8000000b (rw- cached) data 177616 B -> pa 0x1aba90000
+mali: section  5: va 0x1000000-0x1040000 flags 0x80000009 (r-- cached) data 177616 B -> pa 0x1abad0000
+mali: section 0x3000000-0x3040000 is protected-mode only, skipped
+mali: section  6: va 0x4000000-0x4010000 flags 0xc000001b (rw- nc shared) data 8192 B -> pa 0x1abb10000
+mali: 7 sections loaded, 36864 bytes of page tables, root 0x1aba00000
+mali: AS0 enabled: transtab 0x1aba00000 transcfg 0x420001c6 memattr 0x4c4c4c4c9c4c9f4c
+mali: MCU booted: the global interface raised its interrupt (MCU status 1, job irq raw 0x80000000)
+mali: CSF interface v1.1.0, features 0, 8 groups (stride 0xa0), instrumentation features 0x71, input 0x4002000 output 0x4006000
+mali: group 0: 8 streams (stride 0xc), features 0, suspend buffer 0x63c0
+mali: global interface config + ping ACKNOWLEDGED (req 0x10e ack 0x10e, job irq raw 0x80000000, MCU status 1)
+mali: service "MaliService" registered: userland can open it (IOServiceGetMatchingService); sandbox grant: gpu-test,backboardd,iconservicesagen,Preferences,SpringBoard,PosterBoard,WidgetRenderer_D,AegirPoster,KaleidoscopePost,CollectionsPoste,PhotosPostermali: metal: AGXAccelerator (an IOAcceleratorES) registered, plugin NativeMaliMetal class NativeMaliMetalDevice, sandbox grant backboardd,iconservicesagen,Preferences,SpringBoard,PosterBoard,WidgetRenderer_D,AegirPoster,KaleidoscopePost,CollectionsPoste,Popi5plus: display: /vram path 'IOService:' (provider 'J120AP'); fromPath service 0 tree 0
+opi5plus: display: /vram published, 256 MiB at 0x100000000, for IOSurface's region table
+opi5plus: display: IOSurfaceRoot 0xfffffff6fe034000 stored at +5632 for the family
+opi5plus: display: region table left empty (offline-legacy-vram-region=0)
+opi5plus: display: default surface not attempted (offline-legacy-default-surface=0); the creator is gated and forcing it on panics later at 0xfffffff00578d110
+virtual bool IOMobileFramebufferLegacy::start(IOService *)
+IOMFB: driver commit: 
+virtual bool IOMobileFramebufferLegacy::start(IOService *): provider was not AppleARMIODevice.
+opi5: display: startHardware 1920x1080 v_display 1 -> primary forced
+opi5plus: display: region table left empty (offline-legacy-vram-region=0)
+opi5plus: display: default surface not attempted (offline-legacy-default-surface=0); the creator is gated and forcing it on panics later at 0xfffffff00578d110
+rk3588: vop-direct: Esmart2 MST 0x1c14 VIR 0x1c1c VP2 cfg_done 0x48004
+rk3588: vop-direct: IOMMU status 00000018 00000018 before, 00000019 00000019 after (paging on), tables at 0x1abb20000, dte abb20100 abb20100, window ee070000 vir 00000780
+opi5: display late: stage 10 meta 0 init 1 size 0x2ef8 parent 1 probe 1 start 1 dt 1
+opi5: display late: IOSurface kext 0 found 1 video 0xee070000+0x7e9000 gop map 0xfffffff617b74150 1920x1080
+opi5: display late: powered 1/1 dims 1920x1080 unit 0/2 pm 4/0
+ifnet_attach: All kernel threads created for interface lo0 have been scheduled at least once. Proceeding.
+skip attaching fsw to lo0 using legacy TX modelAdded memory device md0/rmd0 (03000000/0E000000) at FFFFFFF008485000 for 000000000110F000
+Waiting on <dict ID="0"><key>IOProviderClass</key><string ID="1">IOMedia</string><key>IOPropertyMatch</key><dict ID="2"><key>UUID</key><string ID="3">04769D26-2CA0-4825-B443-E2E5F88300F2</string></dict></dict>
+NativeEmmc: SystemOS settled with 3 IOMedia below it, 122 block requests, 0 failures
+NativeEmmc: media disk0: content , 3303014400 bytes, whole, read-only uuid -
+NativeEmmc: media disk1: content EF57347C-0000-11AA-AA11-00306543ECAC, 3303014400 bytes, whole, read-only uuid E886F82C-EE56-4B52-AF5F-E70BF46320C4
+NativeEmmc: media disk1s1: content 41504653-0000-11AA-AA11-00306543ECAC, 3303014400 bytes, slice, read-only uuid 8846FE78-2910-4297-AF97-D59BB6F8FC16
+NativeEmmc:   volume "DawnUpdate21H461.J120J121J207J208SystemCryptex" status Online sealed Yes
+NativeEmmc: original IOBlockStorageDevice: class size 0x90 (expect 0x90), IOService 0x88 (expect 0x88), parent link ok
+NativeEmmc: published OS: lba 421464064 + 11870275 blocks (5796 MiB), read-only
+dev_init:303: disk4s1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk4s1 device_handle block size 4096 block count 1483776 features 0 internal 
+nx_mount:1275: disk4s1 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1617: disk4s1 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk4s1 stable checkpoint indices: desc 2 data 4
+Got boot device = IOService:/ArmDTPlatform/emmc@2E0000/NativeEmmc/NativeEmmcBlock/IOBlockStorageDriver/UniXNU OS Media/IOGUIDPartitionScheme/Untitled 1@1/AppleAPFSContainerScheme/AppleAPFSMedia/AppleAPFSContainer/DawnUpdate21H461.J120J121J207J208OS@1
+BSD root: disk5s1, major 1, minor 9
+spec_open : si_devbsdunit initialized to (4), throttle_mask is (0x30), isssd is (0)
+disk5s1: device is not readable.
+mockfs_mountroot failed: 13
+apfs_vfsop_mountroot:2965: apfs: mountroot called!
+spec_open : si_devbsdunit initialized to (4), throttle_mask is (0x30), isssd is (0)
+dev_init:303: disk5 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk5 device_handle block size 4096 block count 1483776 features 0 internal 
+nx_mount:1275: disk5 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1617: disk5 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk5 stable checkpoint indices: desc 2 data 4
+apfs_vfsop_mount:2675: disk5 Promoter has been locked 
+fs_lookup_root_snapshot_name:373: disk5s1 failed to get root-snapshot-name from DT
+apfs_find_named_root_snapshot_xid:2035: disk5s1 failed to retrieve default root snapshot xid: No such file or directory (2)
+apfs_find_named_root_snapshot_xid:2073: disk5s1 The global payload bytes pointer is NULL
+apfs_vfsop_mount:2714: disk5s1 failed to find named root snapshot: Need authenticator (81)
+apfs_log_op_with_proc:3091: disk5s1 mounting volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+handle_mount:817: disk5s1 vol-uuid: 04769D26-2CA0-4825-B443-E2E5F88300F2 block size: 4096 block count: 1483776 (unencrypted; flags: 0x1; features: 8.0.12)
+handle_mount:830: disk5s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk5s1 mount-complete volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+NativeEmmc: root device 1,9 (disk5s1) is a read-only volume of the "OS" window: accepted without Apple's root authentication (boot-arg emmc-root-trust=1)
+rootauth: skipped, the root is the owner's eMMC image (emmc-root-trust=1)
+No POST boot-arg set.
+load_init_program: attempting to load /usr/appleinternal/sbin/launchd.development
+VM Swap Subsystem is ON
+NativeEmmc: SystemOS volume 8846FE78-2910-4297-AF97-D59BB6F8FC16 is /dev/disk1s1 (device 1,2), read-only
+opi5plus: SystemOS volume /dev/disk1s1 (device 1,2) goes over / as a union
+spec_open : si_devbsdunit initialized to (0), throttle_mask is (0x3), isssd is (0)
+spec_open : si_devbsdunit initialized to (0), throttle_mask is (0x3), isssd is (0)
+dev_init:303: disk1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk1 device_handle block size 4096 block count 806400 features 0 internal 
+nx_mount:1275: disk1 initializing cache w/hash_size 4096 and cache size 10064
+Failed to open swap file 30
+vm_swap_create_file failed @ 20 secs
+nx_mount:1617: disk1 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk1 stable checkpoint indices: desc 8 data 16
+apfs_log_op_with_proc:3091: disk1s1 mounting volume DawnUpdate21H461.J120J121J207J208SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+handle_mount:817: disk1s1 vol-uuid: 8846FE78-2910-4297-AF97-D59BB6F8FC16 block size: 4096 block count: 806400 (unencrypted; flags: 0x1; features: 28.0.2)
+handle_mount:830: disk1s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk1s1 mount-complete volume DawnUpdate21H461.J120J121J207J208SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+opi5plus: / is a union with the SystemOS cryptex; dyld ignition disabled
+NativeEmmc: Data volume <any> is /dev/disk3s1 (device 1,5), writable
+opi5plus: Data volume /dev/disk3s1 (device 1,5) goes on /private/var
+spec_open : si_devbsdunit initialized to (2), throttle_mask is (0xc), isssd is (0)
+spec_open : si_devbsdunit initialized to (2), throttle_mask is (0xc), isssd is (0)
+dev_init:303: disk3 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk3 device_handle block size 4096 block count 1048576 features 0 internal 
+nx_mount:1275: disk3 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1617: disk3 checkpoint search: largest xid 1038, best xid 1038 @ 10
+nx_mount:1619: disk3 reloading after unclean unmount, checkpoint xid 1038, superblock xid 590
+nx_mount:1644: disk3 stable checkpoint indices: desc 9 data 2105
+spaceman_metazone_init:111: disk3 no metazone for device 0, of size 4294967296 bytes, block_size 4096
+NativeEmmc: FLUSH_CACHE answered SWITCH_ERROR (status 0x00000980): the card has no cache or it is off
+apfs_log_op_with_proc:3091: disk3s1 mounting volume OwnerData, requested by: init (pid 1); parent: kernel_task (pid 0)
+handle_mount:817: disk3s1 vol-uuid: E71F47D8-6708-4E95-B02A-B57BCA51E90A block size: 4096 block count: 1048576 (unencrypted; flags: 0x1; features: 1.0.2)
+spaceman_scan_free_blocks:3878: disk3 scan took 0.005150 s (no trims)
+spaceman_fxc_print_stats:473: disk3 dev 0 smfree 888845/1048576 table 131/131 blocks 886423 5:6766:885237 99.72% range 59032:989544 94.37% scans 1
+spaceman_fxc_print_stats:492: disk3 dev 0 scan_stats[2]: foundmax 885237 extents 1405 blocks 2422 long 5 avg 1 0.27% range 47817:111075 10.59%
+handle_mount:830: disk3s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk3s1 mount-complete volume OwnerData, requested by: init (pid 1); parent: kernel_task (pid 0)
+opi5plus: /private/var mounted
+opi5plus: /private/var is the Data volume now
+opi5plus: mkdir /private/var/db -> 0 0755 0:0
+opi5plus: mkdir /private/var/db/timezone -> 0 0755 0:0
+opi5plus: mkdir /private/var/db/diagnostics -> 0 0755 0:0
+opi5plus: mkdir /private/var/db/uuidtext -> 0 0755 0:0
+opi5plus: mkdir /private/var/db/com.apple.xpc.launchd -> 0 0755 0:0
+opi5plus: mkdir /private/var/mobile -> 0 0755 501:501
+opi5plus: mkdir /private/var/mobile/tmp -> 0 0755 501:501
+opi5plus: mkdir /private/var/mobile/Library -> 0 0755 501:501
+opi5plus: mkdir /private/var/vm -> 0 0755 0:0
+opi5plus: mkdir /private/var/tmp -> 0 01777 0:0
+opi5plus: mkdir /private/var/keybags -> 0 0755 0:0
+opi5plus: mkdir /private/var/preferences -> 0 0755 0:0
+opi5plus: mkdir /private/var/root -> 0 0700 0:0
+opi5plus: mkdir /private/var/run -> 0 0755 0:0
+opi5plus: mkdir /private/var/log -> 0 0755 0:0
+opi5plus: mkdir /private/var/protected -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared/SystemGroup -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobileactivationd -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobileactivationd/Library -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobileactivationd/Library/ucrt -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobileactivationd/Library/dcrt -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobileactivationd/Library/internal -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Data -> 0 0755 0:0
+opi5plus: mkdir /private/var/containers/Data/System -> 0 0755 0:0
+opi5plus: mkdir /private/var/hardware -> 0 0755 0:0
+opi5plus: mkdir /private/var/hardware/MobileActivation -> 0 0755 0:0
+opi5plus: mkdir /private/var/hardware/dcrt -> 0 0755 0:0
+opi5plus: mkdir /private/var/hardware/sdcrt -> 0 0755 0:0
+opi5plus: mkdir /private/var/hardware/factory -> 0 0755 0:0
+opi5plus: mkdir /private/var/mobile/Library/mad -> 0 0755 501:501
+opi5plus: mkdir /private/var/mobile/Library/Preferences -> 0 0755 501:501
+opi5plus: launchd: /private/var/db/com.apple.xpc.launchd/disabled.migrated -> 0
+opi5plus: launchd: /private/var/db/com.apple.xpc.launchd/disabled.plist -> 0
+opi5plus: MG cache wiped /private/var/containers/Shared/SystemGroup/systemgroup.com.apple.mobilegestaltcache/Library/Caches/com.apple.MobileGestalt.plist -> 0
+opi5plus: MG cache wiped /private/var/mobile/Library/Preferences/com.apple.MobileGestalt.plist -> 2
+opi5plus: MG cache wiped /private/var/mobile/Library/Preferences/com.apple.mobilegestalt.plist -> 2
+opi5plus: seed: persistent Data volume, seeded by an earlier boot (/private/var/.opi5plus-seeded exists): nothing copied
+opi5plus: gpu prefs: /private/var/mobile/Library/Preferences/backboardd.plist: 338 bytes, rewriting it
+opi5plus: gpu prefs: /private/var/mobile/Library/Preferences/backboardd.plist: wrote 338 bytes, error 0
+opi5plus: gpu prefs: /private/var/mobile/Library/Preferences/.GlobalPreferences.plist: 210 bytes, already holds CAEnableDeepFramebuffer, rewritten anyway
+opi5plus: gpu prefs: /private/var/mobile/Library/Preferences/.GlobalPreferences.plist: wrote 454 bytes, error 0
+opi5plus: gpu prefs: /private/var/root/Library/Preferences/backboardd.plist: 338 bytes, rewriting it
+opi5plus: gpu prefs: /private/var/root/Library/Preferences/backboardd.plist: wrote 338 bytes, error 0
+opi5plus: gpu prefs: /private/var/root/Library/Preferences/.GlobalPreferences.plist: 454 bytes, already holds CAEnableDeepFramebuffer, rewritten anyway
+opi5plus: gpu prefs: /private/var/root/Library/Preferences/.GlobalPreferences.plist: wrote 454 bytes, error 0
+opi5plus: gpu prefs: backboardd.plist (deep framebuffer and compression off) for mobile and root: 0 failure(s), 2 rewritten
+NativeEmmc: Data (on the card) settled with 3 IOMedia below it, 6 write calls (48 blocks), 0 failures
+NativeEmmc: media disk2: content , 4294967296 bytes, whole, writable uuid -
+NativeEmmc: media disk3: content EF57347C-0000-11AA-AA11-00306543ECAC, 4294967296 bytes, whole, writable uuid 6CB3C880-E8F0-43D7-BE9D-B3EB9EE7799C
+NativeEmmc: media disk3s1: content 41504653-0000-11AA-AA11-00306543ECAC, 4294967296 bytes, slice, writable uuid E71F47D8-6708-4E95-B02A-B57BCA51E90A
+NativeEmmc:   volume "OwnerData" status Online sealed No
+NativeEmmc: OS settled with 4 IOMedia below it, 548 block requests, 0 failures
+NativeEmmc: media disk4: content GUID_partition_scheme, 6077580800 bytes, whole, read-only uuid -
+NativeEmmc: media disk4s1: content 7C3457EF-0000-11AA-AA11-00306543ECAC, 6077546496 bytes, slice, read-only uuid 9232A33A-5F8A-4A09-9A43-E7D8BCFCF4BC
+NativeEmmc: media disk5: content EF57347C-0000-11AA-AA11-00306543ECAC, 6077546496 bytes, whole, read-only uuid 50F8A67F-AFC1-4A1B-BCBB-82162674C67F
+NativeEmmc: media disk5s1: content 41504653-0000-11AA-AA11-00306543ECAC, 6077546496 bytes, slice, read-only uuid 04769D26-2CA0-4825-B443-E2E5F88300F2
+NativeEmmc:   volume "DawnUpdate21H461.J120J121J207J208OS" status Online sealed No
+NativeEmmc: all 2 root windows published
+opi5plus: addon: 4 file(s): 0 written, 4 already in place, 0 failed: 0
+opi5plus: addon: mounted over /System/Library/Extensions: stage 5 status 0 (5 = our bundle visible next to the sealed ones)
+opi5plus: exec: /usr/libexec over /private/var/ngpu/addons/exec: stage 3 status 0; /usr/libexec/mobileactivationd 2960496 -> 70848 bytes
+opi5plus: watchdog armed (timeout index 15)
+opi5plus: path /private/var/db -> 0
+opi5plus: path /private/var/vm -> 0
+opi5plus: path /private/var/mobile -> 0
+opi5plus: path /private/var/tmp -> 0
+opi5plus: path /private/var/keybags -> 0
+opi5plus: path /private/var/preferences -> 0
+opi5plus: path /private/var/root -> 0
+opi5plus: path /System/Library/Caches/com.apple.dyld -> 0
+
+opi5plus: console result 0 base 3993436160 row 7680 w 1920 h 1080 depth 32
+opi5plus: stat /private/var rc 0 uid 0 gid 0 mode 040755
+opi5plus: stat /private/var/mobile rc 0 uid 501 gid 501 mode 040755
+opi5plus: stat /private/var/mobile/Library rc 0 uid 501 gid 501 mode 040755
+opi5plus: stat /private/var/mobile/tmp rc 0 uid 501 gid 501 mode 040755
+opi5plus: stat /private/var/tmp rc 0 uid 0 gid 0 mode 041777
+opi5plus: stat /private/var/db rc 0 uid 0 gid 0 mode 040755
+opi5plus: stat /private/var/db/biome rc 0 uid 501 gid 501 mode 040751
+opi5plus: stat /private/var/containers rc 0 uid 0 gid 0 mode 040755
+load_init_program: attempting to load /sbin/launchd
+shared_region: 0x4db83c4b330926ab [1(launchd)] check_np(0x16f810bb0) vm_shared_region_start_address() failed
+shared_region: 0x4db83c4b330926ab [1(launchd)] check_np(0x16f810150) vm_shared_region_start_address() failed
+armcpu: cpu 0 running, 815 MHz
+armcpu: cpu 1 running, 815 MHz
+armcpu: cpu 2 running, 816 MHz
+armcpu: cpu 3 running, 816 MHz
+
+opi5plus beat 5 s, requests 780, blocks 240749, failures 0, procs 2, stage 32 (L12 late done), vfree 821888, vspec 1370, vcomp 0, vinact 9221, vact 65, vext 10656, vpur 2, vcact 0, vcmode 8, dbavail 890263, lsr -
+opi5: usb: poll frames=8423 reports=1 errors=0 hid_total=1 kbd_seq=1 mouse_seq=0 wheel=0 proto=1
+
+opi5plus beat 10 s, requests 975, blocks 436229, failures 0, procs 2, stage 32 (L12 late done), vfree 821676, vspec 1436, vcomp 0, vinact 9225, vact 69, vext 10730, vpur 2, vcact 0, vcmode 8, dbavail 890263, lsr -
+
+opi5plus beat 15 s, requests 1138, blocks 595405, failures 0, procs 2, stage 32 (L12 late done), vfree 821344, vspec 1546, vcomp 0, vinact 9229, vact 73, vext 10848, vpur 2, vcact 0, vcmode 8, dbavail 890263, lsr -
+opi5: usb: poll frames=8829 reports=0 errors=0 hid_total=1 kbd_seq=1 mouse_seq=0 wheel=0 proto=1
+
+opi5plus beat 20 s, requests 1290, blocks 753821, failures 0, procs 2, stage 32 (L12 late done), vfree 821088, vspec 1546, vcomp 0, vinact 9229, vact 73, vext 10848, vpur 2, vcact 0, vcmode 8, dbavail 890263, lsr -
+
+opi5plus beat 25 s, requests 1529, blocks 980821, failures 0, procs 2, stage 32 (L12 late done), vfree 820076, vspec 1778, vcomp 0, vinact 9237, vact 81, vext 11096, vpur 2, vcact 0, vcmode 8, dbavail 890263, lsr -
+opi5: hid: inject: t+30 s: gestures 0 reports 0 fails 0 taps 0 open 1 driver 0xfffffff5315ba6a0
+opi5: usb: poll frames=8829 reports=0 errors=0 hid_total=1 kbd_seq=1 mouse_seq=0 wheel=0 proto=1
+opi5: display t+30s: opened 0 (last pid 0 type 0 status ffffffff ) seen 0 clients, 0 calls
+opi5: display t+30s: swap ok 0 rej 0 (reason 0) copy 0 (status ffffffff, 0 B, 0 copies) retired 0 gen 0/0 frames 0 gop 0/0 timeouts 0 prepare-fail 0, sd pio bursts 0, chunk us 0, chunks 0, fill us 0, drain us 0
+opi5: display t+30s: registry: class match IOMobileFramebuffer published, IOHIDSystem absent; our IOName NativeLegacyDisplay IOClass ?, registrations 1, stage 10, busy 0; IOHIDEventService 2, IOHIDEventDriver 2
+opi5: display t+30s: vop direct (iommu 1, status 00000019 00000019): flips 0, surfaces mapped 0 (map failures 0, let go 0, remaps 0, zap timeouts 0), latch mean 0 us longest 0 us (0 over 50 ms), copy fallbacks 0, back to boot 0
+
+opi5plus beat 30 s, requests 1679, blocks 1138973, failures 0, procs 2, stage 32 (L12 late done), vfree 820134, vspec 1778, vcomp 0, vinact 9237, vact 81, vext 11096, vpur 2, vcact 0, vcmode 8, dbavail 890263, lsr -
+   DDR b8ce94f14b cym 25/09/26-15:48.05,fwver: v1.20
+  DDR b8ce94f14b cym 25/09/26-15:48.05,fwver: v1.20
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+ch0 ttot6
+LPDDR5, 2400MHz
+channel[0] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch1 ttot6
+channel[1] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch2 ttot6
+channel[2] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch3 ttot6
+channel[3] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+Manufacturer ID:0xff
+DQS rds:h1,h1, 
+CH0 RX Vref:26.3%, TX Vref:19.0%,19.0%
+DQ rds:l2 h1 l0 l0 h1 l0 h2 h1 , l0 h1 l2 h3 h1 h7 h1 h1 
+
+DQS rds:l0,h1, 
+CH1 RX Vref:27.5%, TX Vref:19.0%,19.0%
+DQ rds:l3 h1 l0 h1 h5 h7 h3 h1 , l0 h3 h4 h1 h4 h7 h2 h5 
+
+DQS rds:l0,l0, 
+CH2 RX Vref:27.1%, TX Vref:22.0%,22.0%
+DQ rds:h2 h6 h2 h5 h3 h1 h4 h5 , h1 h6 h4 h2 l0 h2 h1 h3 
+
+DQS rds:h1,h1, 
+CH3 RX Vref:29.7%, TX Vref:19.0%,19.0%
+DQ rds:h5 h1 h1 h3 l0 h3 h7 l1 , h4 l1 h4 h1 l0 h1 h3 h7 
+
+stride=0x2, ddr_config=0x6
+hash ch_mask0-1 0x20 0x40, bank_mask0-3 0x0 0x2400 0x44800 0x89000, rank_mask0 0x2000
+change to F1: 534MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+change to F2: 1320MHz
+ch0 ttot8
+ch1 ttot8
+ch2 ttot8
+ch3 ttot8
+change to F3: 1968MHz
+ch0 ttot7
+ch1 ttot7
+ch2 ttot7
+ch3 ttot7
+change to F0: 2400MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+out
+
+U-Boot SPL 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+Trying to boot from MMC2
+  DDR b8ce94f14b cym 25/09/26-15:48.05,fwver: v1.20
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+ch0 ttot6
+LPDDR5, 2400MHz
+channel[0] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch1 ttot6
+channel[1] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch2 ttot6
+channel[2] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch3 ttot6
+channel[3] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+Manufacturer ID:0xff
+DQS rds:h1,h1, 
+CH0 RX Vref:26.3%, TX Vref:18.0%,19.0%
+DQ rds:l2 h1 l0 l0 h1 l0 h2 h1 , l0 h1 l2 h3 h1 h7 h1 h1 
+
+DQS rds:l0,h1, 
+CH1 RX Vref:27.5%, TX Vref:19.0%,19.0%
+DQ rds:l3 h1 l0 h1 h5 h7 h4 h1 , l0 h3 h3 h1 h4 h7 h1 h6 
+
+DQS rds:l0,l0, 
+CH2 RX Vref:27.5%, TX Vref:20.0%,20.0%
+DQ rds:h2 h6 h2 h6 h3 h1 h5 h6 , h2 h6 h5 h3 l0 h3 h1 h4 
+
+DQS rds:h1,h1, 
+CH3 RX Vref:28.9%, TX Vref:18.0%,19.0%
+DQ rds:h5 l0 h1 h2 l0 h3 h6 l1 , h3 l1 h3 l0 l0 l0 h2 h5 
+
+stride=0x2, ddr_config=0x6
+hash ch_mask0-1 0x20 0x40, bank_mask0-3 0x0 0x2400 0x44800 0x89000, rank_mask0 0x2000
+change to F1: 534MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+change to F2: 1320MHz
+ch0 ttot8
+ch1 ttot8
+ch2 ttot8
+ch3 ttot8
+change to F3: 1968MHz
+ch0 ttot7
+ch1 ttot7
+ch2 ttot7
+ch3 ttot7
+change to F0: 2400MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+out
+
+U-Boot SPL 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+Trying to boot from MMC2
+## Checking hash(es) for config config-1 ... OK
+## Checking hash(es) for Image atf-1 ... sha256+ OK
+## Checking hash(es) for Image u-boot ... sha256+ OK
+## Checking hash(es) for Image fdt-1 ... sha256+ OK
+## Checking hash(es) for Image atf-2 ... sha256+ OK
+## Checking hash(es) for Image atf-3 ... sha256+ OK
+INFO:    Preloader serial: 2
+NOTICE:  BL31: v2.3():v2.3-868-g040d2de11:derrick.huang, fwver: v1.48
+NOTICE:  BL31: Built : 15:02:44, Dec 19 2024
+INFO:    spec: 0x1
+INFO:    code: 0x88
+INFO:    ext 32k is not valid
+INFO:    ddr: stride-en 4CH
+INFO:    GICv3 without legacy support detected.
+INFO:    ARM GICv3 driver initialized in EL3
+INFO:    valid_cpu_msk=0xff bcore0_rst = 0x0, bcore1_rst = 0x0
+INFO:    l3 cache partition cfg-0
+INFO:    system boots from cpu-hwid-0
+INFO:    bypass memory repair
+INFO:    idle_st=0x21fff, pd_st=0x11fff9, repair_st=0xfff70001
+INFO:    dfs DDR fsp_params[0].freq_mhz= 2400MHz
+INFO:    dfs DDR fsp_params[1].freq_mhz= 534MHz
+INFO:    dfs DDR fsp_params[2].freq_mhz= 1320MHz
+INFO:    dfs DDR fsp_params[3].freq_mhz= 1968MHz
+INFO:    BL31: Initialising Exception Handling Framework
+INFO:    BL31: Initializing runtime services
+WARNING: No OPTEE provided by BL2 boot loader, Booting device without OPTEE initialization. SMC`s destined for OPTEE will return SMC_UNK
+ERROR:   Error initializing runtime service opteed_fast
+INFO:    BL31: Preparing for EL3 exit to normal world
+INFO:    Entry point address = 0x800000
+INFO:    SPSR = 0x3c9
+
+
+U-Boot 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+DRAM:  32 GiB (total 31.7 GiB)
+Core:  796 devices, 31 uclasses, devicetree: separate
+MMC:   mmc@fe2c0000: 0, mmc@fe2e0000: 1
+Loading Environment from nowhere...Loading Environment from nowhere... OK
+In:    serial@feb50000
+Out:   serial@feb50000
+Err:   serial@feb50000
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+Net:   eth1: ethernet@fe1c0000, eth0: ethernet@fe1b0000
+[2KHit any key to stop autoboot: 1[2KHit any key to stop autoboot: 0
+Scanning for bootflows in all bootdevs
+Seq  Method       State   Uclass    Part  Name                      Filename
+---  -----------  ------  --------  ----  ------------------------  ----------------
+Scanning global bootmeth 'efi_mgr':
+7[r[999;999H[6n8   DDR b8ce94f14b cym 25/09/26-15:48.05,fwver: v1.20
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+ch0 ttot6
+LPDDR5, 2400MHz
+channel[0] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch1 ttot6
+channel[1] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch2 ttot6
+channel[2] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch3 ttot6
+channel[3] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+Manufacturer ID:0xff
+DQS rds:h1,h1, 
+CH0 RX Vref:26.3%, TX Vref:19.0%,18.0%
+DQ rds:l2 h1 l0 l0 h1 l0 h2 h1 , l0 h1 l2 h3 h1 h7 l0 h1 
+
+DQS rds:l0,h1, 
+CH1 RX Vref:26.7%, TX Vref:19.0%,19.0%
+DQ rds:l5 h1 l1 l0 h4 h7 h2 h1 , l0 h2 h3 h1 h3 h7 h1 h4 
+
+DQS rds:l0,l0, 
+CH2 RX Vref:27.5%, TX Vref:21.0%,21.0%
+DQ rds:h2 h6 h2 h6 h4 h1 h4 h5 , h2 h6 h5 h3 l0 h3 h1 h4 
+
+DQS rds:h1,h1, 
+CH3 RX Vref:29.3%, TX Vref:18.0%,18.0%
+DQ rds:h4 l0 h1 h2 l0 h4 h6 l1 , h4 l1 h3 l0 l0 l0 h2 h6 
+
+stride=0x2, ddr_config=0x6
+hash ch_mask0-1 0x20 0x40, bank_mask0-3 0x0 0x2400 0x44800 0x89000, rank_mask0 0x2000
+change to F1: 534MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+change to F2: 1320MHz
+ch0 ttot8
+ch1 ttot8
+ch2 ttot8
+ch3 ttot8
+change to F3: 1968MHz
+ch0 ttot7
+ch1 ttot7
+ch2 ttot7
+ch3 ttot7
+change to F0: 2400MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+out
+
+U-Boot SPL 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+Trying to boot from MMC2
+## Checking hash(es) for config config-1 ... OK
+## Checking hash(es) for Image atf-1 ... sha256+ OK
+## Checking hash(es) for Image u-boot ... sha256+ OK
+## Checking hash(es) for Image fdt-1 ... sha256+ OK
+## Checking hash(es) for Image atf-2 ... sha256+ OK
+## Checking hash(es) for Image atf-3 ... sha256+ OK
+INFO:    Preloader serial: 2
+NOTICE:  BL31: v2.3():v2.3-868-g040d2de11:derrick.huang, fwver: v1.48
+NOTICE:  BL31: Built : 15:02:44, Dec 19 2024
+INFO:    spec: 0x1
+INFO:    code: 0x88
+INFO:    ext 32k is not valid
+INFO:    ddr: stride-en 4CH
+INFO:    GICv3 without legacy support detected.
+INFO:    ARM GICv3 driver initialized in EL3
+INFO:    valid_cpu_msk=0xff bcore0_rst = 0x0, bcore1_rst = 0x0
+INFO:    l3 cache partition cfg-0
+INFO:    system boots from cpu-hwid-0
+INFO:    bypass memory repair
+INFO:    idle_st=0x21fff, pd_st=0x11fff9, repair_st=0xfff70001
+INFO:    dfs DDR fsp_params[0].freq_mhz= 2400MHz
+INFO:    dfs DDR fsp_params[1].freq_mhz= 534MHz
+INFO:    dfs DDR fsp_params[2].freq_mhz= 1320MHz
+INFO:    dfs DDR fsp_params[3].freq_mhz= 1968MHz
+INFO:    BL31: Initialising Exception Handling Framework
+INFO:    BL31: Initializing runtime services
+WARNING: No OPTEE provided by BL2 boot loader, Booting device without OPTEE initialization. SMC`s destined for OPTEE will return SMC_UNK
+ERROR:   Error initializing runtime service opteed_fast
+INFO:    BL31: Preparing for EL3 exit to normal world
+INFO:    Entry point address = 0x800000
+INFO:    SPSR = 0x3c9
+
+
+U-Boot 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+DRAM:  32 GiB (total 31.7 GiB)
+Core:  796 devices, 31 uclasses, devicetree: separate
+MMC:   mmc@fe2c0000: 0, mmc@fe2e0000: 1
+Loading Environment from nowhere...Loading Environment from nowhere... OK
+In:    serial@feb50000
+Out:   serial@feb50000
+Err:   serial@feb50000
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+Net:   eth1: ethernet@fe1c0000, eth0: ethernet@fe1b0000
+[2KHit any key to stop autoboot: 1[2KHit any key to stop autoboot: 0
+Scanning for bootflows in all bootdevs
+Seq  Method       State   Uclass    Part  Name                      Filename
+---  -----------  ------  --------  ----  ------------------------  ----------------
+Scanning global bootmeth 'efi_mgr':
+7[r[999;999H[6n8 

@@ -1,0 +1,38 @@
+/dts-v1/;
+/include/ "rk3588.dtsi"
+
+/ {
+	model = "LCKFB Taishan Pi 4M V1";
+	compatible = "lckfb,tspi-4m-rk3588", "rockchip,rk3588";
+
+	// 4 GiB contiguous window inside the 16 GiB high bank (0x400000000..0x7FFFFFFFF)
+	// reported Available by the 32 GiB TaiShanPi 4M UEFI memory map.
+	memory@400000000 {
+		device_type = "memory";
+		reg = <4 0x00000000 1 0x00000000>;
+	};
+};
+
+&uart2 { status = "okay"; };
+&emmc { status = "okay"; };
+
+&{/soc} {
+	sd: mmc@fe2c0000 {
+		compatible = "rockchip,rk3588-dw-mshc", "rockchip,rk3288-dw-mshc";
+		unixnu,adt-name = "sdmmc";
+		reg = <0 0xfe2c0000 0 0x4000>;
+		status = "okay";
+	};
+
+	vop: vop@fdd90000 {
+		compatible = "rockchip,rk3588-vop";
+		reg = <0 0xfdd90000 0 0x4200>, <0 0xfdd95000 0 0x1000>;
+		status = "disabled";
+	};
+
+	hdmi0: hdmi@fde80000 {
+		compatible = "rockchip,rk3588-dw-hdmi";
+		reg = <0 0xfde80000 0 0x10000>, <0 0xfde90000 0 0x10000>;
+		status = "disabled";
+	};
+};

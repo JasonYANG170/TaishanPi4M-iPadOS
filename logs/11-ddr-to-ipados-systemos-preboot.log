@@ -1,0 +1,638 @@
+DDR b8ce94f14b cym 25/09/26-15:48.05,fwver: v1.20
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+ch0 ttot6
+LPDDR5, 2400MHz
+channel[0] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch1 ttot6
+channel[1] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch2 ttot6
+channel[2] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+ch3 ttot6
+channel[3] BW=16 Col=10 Bk=16 CS0 Row=17 CS1 Row=17 CS=2 Die BW=8 Size=8192MB
+Manufacturer ID:0xff
+DQS rds:h1,h1,
+CH0 RX Vref:26.3%, TX Vref:19.0%,18.0%
+DQ rds:l2 h1 l0 l0 h1 l0 h2 h1 , l0 h1 l2 h3 l0 h7 h1 h1
+
+DQS rds:l0,h1,
+CH1 RX Vref:27.1%, TX Vref:19.0%,19.0%
+DQ rds:l4 l0 l1 l0 h4 h7 h2 h1 , l0 h2 h2 h1 h3 h6 h1 h4
+
+DQS rds:l0,l0,
+CH2 RX Vref:27.1%, TX Vref:21.0%,21.0%
+DQ rds:h2 h5 h2 h6 h3 h1 h4 h5 , h1 h6 h4 h3 l0 h2 h1 h4
+
+DQS rds:h1,h1,
+CH3 RX Vref:29.3%, TX Vref:18.0%,18.0%
+DQ rds:h4 l0 h1 h2 l1 h3 h5 l2 , h3 l1 h3 h1 l0 l0 h2 h6
+
+stride=0x2, ddr_config=0x6
+hash ch_mask0-1 0x20 0x40, bank_mask0-3 0x0 0x2400 0x44800 0x89000, rank_mask0 0x2000
+change to F1: 534MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+change to F2: 1320MHz
+ch0 ttot8
+ch1 ttot8
+ch2 ttot8
+ch3 ttot8
+change to F3: 1968MHz
+ch0 ttot7
+ch1 ttot7
+ch2 ttot7
+ch3 ttot7
+change to F0: 2400MHz
+ch0 ttot6
+ch1 ttot6
+ch2 ttot6
+ch3 ttot6
+out
+
+U-Boot SPL 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+Trying to boot from MMC2
+## Checking hash(es) for config config-1 ... OK
+## Checking hash(es) for Image atf-1 ... sha256+ OK
+## Checking hash(es) for Image u-boot ... sha256+ OK
+## Checking hash(es) for Image fdt-1 ... sha256+ OK
+## Checking hash(es) for Image atf-2 ... sha256+ OK
+## Checking hash(es) for Image atf-3 ... sha256+ OK
+INFO:    Preloader serial: 2
+NOTICE:  BL31: v2.3():v2.3-868-g040d2de11:derrick.huang, fwver: v1.48
+NOTICE:  BL31: Built : 15:02:44, Dec 19 2024
+INFO:    spec: 0x1
+INFO:    code: 0x88
+INFO:    ext 32k is not valid
+INFO:    ddr: stride-en 4CH
+INFO:    GICv3 without legacy support detected.
+INFO:    ARM GICv3 driver initialized in EL3
+INFO:    valid_cpu_msk=0xff bcore0_rst = 0x0, bcore1_rst = 0x0
+INFO:    l3 cache partition cfg-0
+INFO:    system boots from cpu-hwid-0
+INFO:    bypass memory repair
+INFO:    idle_st=0x21fff, pd_st=0x11fff9, repair_st=0xfff70001
+INFO:    dfs DDR fsp_params[0].freq_mhz= 2400MHz
+INFO:    dfs DDR fsp_params[1].freq_mhz= 534MHz
+INFO:    dfs DDR fsp_params[2].freq_mhz= 1320MHz
+INFO:    dfs DDR fsp_params[3].freq_mhz= 1968MHz
+INFO:    BL31: Initialising Exception Handling Framework
+INFO:    BL31: Initializing runtime services
+WARNING: No OPTEE provided by BL2 boot loader, Booting device without OPTEE initialization. SMC`s destined for OPTEE will return SMC_UNK
+ERROR:   Error initializing runtime service opteed_fast
+INFO:    BL31: Preparing for EL3 exit to normal world
+INFO:    Entry point address = 0x800000
+INFO:    SPSR = 0x3c9
+
+
+U-Boot 2026.10_armbian-2026.10-S5508-P7453-H7144-Vdd7d-Bd800-R448a (Dec 08 2026 - 09:49:45 +0800)
+
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+DRAM:  32 GiB (total 31.7 GiB)
+Core:  796 devices, 31 uclasses, devicetree: separate
+MMC:   mmc@fe2c0000: 0, mmc@fe2e0000: 1
+Loading Environment from nowhere...
+Loading Environment from nowhere... OK
+In:    serial@feb50000
+Out:   serial@feb50000
+Err:   serial@feb50000
+Model: LCKFB Taishan Pi 4M V1
+SoC:   RK3588
+Net:   eth1: ethernet@fe1c0000, eth0: ethernet@fe1b0000
+
+Hit any key to stop autoboot: 1
+Hit any key to stop autoboot: 0
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> <INTERRUPT>
+=> setenv ipaddr [LAN address]; setenv serverip [LAN address]; setenv netmask 255.255.255.0; setenv netretry once; setenv ethact ethernet@fe1c0000; if mmc dev 0 && mmc rescan; then mmc info; fi; setenv fdt_high ffffffffffffffff; setenv initrd_high ffffffffffffffff; if tftpboot 0x12000000 recovery/board.dtb && fdt addr 0x12000000 && fdt resize 0x4000 && tftpboot 0x0a000000 recovery/Image-ramdisk && tftpboot 0x30000000 recovery/payload.fat; then booti 0x0a000000 0x30000000:${filesize} 0x12000000; fi
+switch to partitions #0, OK
+mmc0 is current device
+Device: mmc@fe2c0000
+Manufacturer ID: 9c
+OEM: 534f
+Name: USD00
+Bus Speed: 50000000
+Mode: SD High Speed (50MHz)
+Rd Block Len: 512
+SD version 3.0
+High Capacity: Yes
+Capacity: 58.9 GiB
+Bus Width: 4-bit
+Erase Group Size: 512 Bytes
+ethernet@fe1c0000 Waiting for PHY auto negotiation to complete...... done
+Using ethernet@fe1c0000 device
+TFTP from server [LAN address]; our IP address is [LAN address]
+Filename 'recovery/board.dtb'.
+Load address: 0x12000000
+Loading: *####################
+	 53.7 KiB/s
+done
+Bytes transferred = 289360 (46a50 hex)
+Working FDT set to 12000000
+Using ethernet@fe1c0000 device
+TFTP from server [LAN address]; our IP address is [LAN address]
+Filename 'recovery/Image-ramdisk'.
+Load address: 0xa000000
+Loading: *#################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #############################################T ####################
+	 #################################
+	 894.5 KiB/s
+done
+Bytes transferred = 5251488 (5021a0 hex)
+Using ethernet@fe1c0000 device
+TFTP from server [LAN address]; our IP address is [LAN address]
+Filename 'recovery/payload.fat'.
+Load address: 0x30000000
+Loading: *#################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 #################################################################
+	 ###########################################
+	 11.8 MiB/s
+done
+Bytes transferred = 134217728 (8000000 hex)
+## Flattened Device Tree blob at 12000000
+   Booting using the fdt blob at 0x12000000
+Working FDT set to 12000000
+WARNING:
+The 'fdt_high' environment variable is set to ~0. This is known to cause
+boot failures due to placement of DT at non-8-byte-aligned addresses.
+This system will likely fail to boot. Unset the 'fdt_high' environment
+variable and submit a fix upstream.
+   Using Device Tree in place at 0000000012000000, end 000000001204dfff
+Working FDT set to 12000000
+[image_setup_libfdt] called
+[image_setup_libfdt] calling fdt_fixup_ethernet
+[fdt_fixup_ethernet] called
+[fdt_fixup_ethernet] alias #0: name='csi2dcphy0', path='/csi2-dcphy0'
+[fdt_fixup_ethernet] alias #1: name='csi2dcphy1', path='/csi2-dcphy1'
+[fdt_fixup_ethernet] alias #2: name='csi2dphy0', path='/csi2-dphy0'
+[fdt_fixup_ethernet] alias #3: name='csi2dphy1', path='/csi2-dphy1'
+[fdt_fixup_ethernet] alias #4: name='csi2dphy2', path='/csi2-dphy2'
+[fdt_fixup_ethernet] alias #5: name='csi2dphy3', path='/csi2-dphy3'
+[fdt_fixup_ethernet] alias #6: name='csi2dphy4', path='/csi2-dphy4'
+[fdt_fixup_ethernet] alias #7: name='csi2dphy5', path='/csi2-dphy5'
+[fdt_fixup_ethernet] alias #8: name='dsi0', path='/dsi@fde20000'
+[fdt_fixup_ethernet] alias #9: name='dsi1', path='/dsi@fde30000'
+[fdt_fixup_ethernet] alias #10: name='ethernet1', path='/ethernet@fe1c0000'
+[fdt_fixup_ethernet] env var for alias 'ethernet1' is 'eth1addr', value='[MAC redacted]'
+[fdt_fixup_ethernet] Patching node '/ethernet@fe1c0000' (offset 122212) with MAC [MAC redacted]
+[fdt_fixup_ethernet] alias #11: name='gpio0', path='/pinctrl/gpio@fd8a0000'
+[fdt_fixup_ethernet] alias #12: name='gpio1', path='/pinctrl/gpio@fec20000'
+[fdt_fixup_ethernet] alias #13: name='gpio2', path='/pinctrl/gpio@fec30000'
+[fdt_fixup_ethernet] alias #14: name='gpio3', path='/pinctrl/gpio@fec40000'
+[fdt_fixup_ethernet] alias #15: name='gpio4', path='/pinctrl/gpio@fec50000'
+[fdt_fixup_ethernet] alias #16: name='i2c0', path='/i2c@fd880000'
+[fdt_fixup_ethernet] alias #17: name='i2c1', path='/i2c@fea90000'
+[fdt_fixup_ethernet] alias #18: name='i2c2', path='/i2c@feaa0000'
+[fdt_fixup_ethernet] alias #19: name='i2c3', path='/i2c@feab0000'
+[fdt_fixup_ethernet] alias #20: name='i2c4', path='/i2c@feac0000'
+[fdt_fixup_ethernet] alias #21: name='i2c5', path='/i2c@fead0000'
+[fdt_fixup_ethernet] alias #22: name='i2c6', path='/i2c@fec80000'
+[fdt_fixup_ethernet] alias #23: name='i2c7', path='/i2c@fec90000'
+[fdt_fixup_ethernet] alias #24: name='i2c8', path='/i2c@feca0000'
+[fdt_fixup_ethernet] alias #25: name='rkcif_mipi_lvds0', path='/rkcif-mipi-lvds'
+[fdt_fixup_ethernet] alias #26: name='rkcif_mipi_lvds1', path='/rkcif-mipi-lvds1'
+[fdt_fixup_ethernet] alias #27: name='rkcif_mipi_lvds2', path='/rkcif-mipi-lvds2'
+[fdt_fixup_ethernet] alias #28: name='rkcif_mipi_lvds3', path='/rkcif-mipi-lvds3'
+[fdt_fixup_ethernet] alias #29: name='rkcif_mipi_lvds4', path='/rkcif-mipi-lvds4'
+[fdt_fixup_ethernet] alias #30: name='rkcif_mipi_lvds5', path='/rkcif-mipi-lvds5'
+[fdt_fixup_ethernet] alias #31: name='rkvdec0', path='/rkvdec-core@fdc38000'
+[fdt_fixup_ethernet] alias #32: name='rkvdec1', path='/rkvdec-core@fdc48000'
+[fdt_fixup_ethernet] alias #33: name='rkvenc0', path='/rkvenc-core@fdbd0000'
+[fdt_fixup_ethernet] alias #34: name='rkvenc1', path='/rkvenc-core@fdbe0000'
+[fdt_fixup_ethernet] alias #35: name='jpege0', path='/jpege-core@fdba0000'
+[fdt_fixup_ethernet] alias #36: name='jpege1', path='/jpege-core@fdba4000'
+[fdt_fixup_ethernet] alias #37: name='jpege2', path='/jpege-core@fdba8000'
+[fdt_fixup_ethernet] alias #38: name='jpege3', path='/jpege-core@fdbac000'
+[fdt_fixup_ethernet] alias #39: name='serial0', path='/serial@fd890000'
+[fdt_fixup_ethernet] alias #40: name='serial1', path='/serial@feb40000'
+[fdt_fixup_ethernet] alias #41: name='serial2', path='/serial@feb50000'
+[fdt_fixup_ethernet] alias #42: name='serial3', path='/serial@feb60000'
+[fdt_fixup_ethernet] alias #43: name='serial4', path='/serial@feb70000'
+[fdt_fixup_ethernet] alias #44: name='serial5', path='/serial@feb80000'
+[fdt_fixup_ethernet] alias #45: name='serial6', path='/serial@feb90000'
+[fdt_fixup_ethernet] alias #46: name='serial7', path='/serial@feba0000'
+[fdt_fixup_ethernet] alias #47: name='serial8', path='/serial@febb0000'
+[fdt_fixup_ethernet] alias #48: name='serial9', path='/serial@febc0000'
+[fdt_fixup_ethernet] alias #49: name='spi0', path='/spi@feb00000'
+[fdt_fixup_ethernet] alias #50: name='spi1', path='/spi@feb10000'
+[fdt_fixup_ethernet] alias #51: name='spi2', path='/spi@feb20000'
+[fdt_fixup_ethernet] alias #52: name='spi3', path='/spi@feb30000'
+[fdt_fixup_ethernet] alias #53: name='spi4', path='/spi@fecb0000'
+[fdt_fixup_ethernet] alias #54: name='spi5', path='/spi@fe2b0000'
+[fdt_fixup_ethernet] alias #55: name='hdcp0', path='/hdcp@fde40000'
+[fdt_fixup_ethernet] alias #56: name='hdcp1', path='/hdcp@fde70000'
+[fdt_fixup_ethernet] alias #57: name='dp0', path='/dp@fde50000'
+[fdt_fixup_ethernet] alias #58: name='dp1', path='/dp@fde60000'
+[fdt_fixup_ethernet] alias #59: name='edp0', path='/edp@fdec0000'
+[fdt_fixup_ethernet] alias #60: name='edp1', path='/edp@fded0000'
+[fdt_fixup_ethernet] alias #61: name='ethernet0', path='/ethernet@fe1b0000'
+[fdt_fixup_ethernet] env var for alias 'ethernet0' is 'ethaddr', value='[MAC redacted]'
+[fdt_fixup_ethernet] Patching node '/ethernet@fe1b0000' (offset 210252) with MAC [MAC redacted]
+[fdt_fixup_ethernet] alias #62: name='hdptx0', path='/phy@fed60000'
+[fdt_fixup_ethernet] alias #63: name='hdptx1', path='/phy@fed70000'
+[fdt_fixup_ethernet] alias #64: name='hdptxhdmi0', path='/phy@fed60000'
+[fdt_fixup_ethernet] alias #65: name='hdptxhdmi1', path='/phy@fed70000'
+[fdt_fixup_ethernet] alias #66: name='hdmi0', path='/hdmi@fde80000'
+[fdt_fixup_ethernet] alias #67: name='hdmi1', path='/hdmi@fdea0000'
+[fdt_fixup_ethernet] alias #68: name='hdmirx0', path='/hdmirx-controller@fdee0000'
+[fdt_fixup_ethernet] alias #69: name='usbdp0', path='/phy@fed80000'
+[fdt_fixup_ethernet] alias #70: name='usbdp1', path='/phy@fed90000'
+[fdt_fixup_ethernet] alias #71: name='mmc0', path='/mmc@fe2e0000'
+[fdt_fixup_ethernet] alias #72: name='mmc1', path='/mmc@fe2c0000'
+[fdt_fixup_ethernet] alias #73: name='mmc2', path='/mmc@fe2d0000'
+[fdt_fixup_ethernet] SUMMARY: aliases found=74, attempted=2, skipped=0, patched=2
+[image_setup_libfdt] calling ft_board_setup
+[ft_board_setup] called (weak stub)
+
+Starting kernel ...
+
+
+LAUNCHER: EL=02 copying the firmware volume to 0x200000
+LAUNCHER: DW WDT NOT armed (LAUNCHER_WDT=0)
+LAUNCHER: jumping to 0x200000 + 0x9728
+UEFI firmware (version 2f3f826 built at 18:10:43 on Dec  9 2026)
+Tianocore/EDK2 firmware version 2f3f826
+Setup (ESC/F2)   Shell (F1)   Reset to MaskROM (F4)   Continue (Enter)UNIXNU: UniXNU 0.1.0 starting as firmware boot option, firmware EDK II rev 0x10000
+UNIXNU: config: loaded \EFI\UniXNU\unixnu.toml
+UNIXNU: config: 3 entries, 0 drivers, 0 dt patches, 0 acpi tables, 0 slices, 0 kits loaded, 0 skipped
+UNIXNU: ui: graphics 1280x720, scale 1, landscape layout, default theme
+UNIXNU: menu: shown 3 entries, default 0 'xnu', timeout 3000 ms, input yes, rotate 0 ms
+UNIXNU: menu: timeout, booting default 0
+UNIXNU: boot: entry 'xnu' (UniXNU Taishan Pi 4M)
+UNIXNU: xnu: handing off 0 staged kext(s) to loader
+DARWINBOOT: ARM64 va=0xFFFFFFF
+00427C000 pa=0x4007C000 args=0x440AC000 entry=0x432145B8 owned=0x80000000
+DARWINBOOT: video base=0xEE520000 display=1 row=5120 width=1280 height=720 depth=32
+DARWINBOOT: command line: kt_fixed_zones=120 -v serial=1 cpus=1
+DARWINBOOT: inputs validated; exiting boot services
+iBoot didn't extract panic log from previous session crash, this is bad
+Darwin Kernel Version 23.6.0: Wed Dec  9 18:16:41 UTC 2026; :ios-obj/DEVELOPMENT_ARM64_BCM2837
+pmap_startup() init/release time: 87649 microsec
+pmap_startup() delayed init/release of 0 pages
+vm_page_bootstrap: 482217 free pages, 42071 wired pages, (up to 0 of which are delayed free)
+VM boostrap: 51 maps, 153 entries and 128 holes available
+Maximum number of VM swap files: 5
+bsd_pageable            : 0xfffffff000846000 - 0xfffffff0010c8000 (8M)
+gIOKitPageableFixed2    : 0xfffffff0b9800000 - 0xfffffff0bf800000 (96M)
+ipc_kernel_map          : 0xfffffff0bf800000 - 0xfffffff0c1800000 (32M)
+io_submap               : 0xfffffff0c1800000 - 0xfffffff0c2000000 (8M)
+compressor              : 0xfffffff0c2000000 - 0xfffffff169fee000 (2687M)
+gIOKitPageableFixed3    : 0xfffffff169fee000 - 0xfffffff16ffee000 (96M)
+kmem_data_range         : 0xfffffff16ffee000 - 0xfffffff48e583000 (12G)
+bufferhdr               : 0xfffffff48e583000 - 0xfffffff48ea3d000 (4840K)
+kmem_ptr_range_meta     : 0xfffffff48ea3d000 - 0xfffffff48eb14000 (860K)
+zones                   : 0xfffffff48eb14000 - 0xfffffffa8eb14000 (24G)
+zone_meta               : 0xfffffffa8eb14000 - 0xfffffffa950d0000 (101M)
+kmem_ptr_range          : 0xfffffffa950d0000 - 0xfffffffbb30b0000 (4575M)
+kmem_sprayqtn_range     : 0xfffffffbb30b0000 - 0xfffffffbeed7a000 (956M)
+mb                      : 0xfffffffbeed7a000 - 0xfffffffbf2d7a000 (64M)
+ipc_kernel_copy_map     : 0xfffffffbf2d7a000 - 0xfffffffbf357a000 (8M)
+gIOKitPageableFixed1    : 0xfffffffbf357a000 - 0xfffffffbf957a000 (96M)
+gIOKitPageableFixed0    : 0xfffffffbf957a000 - 0xfffffffbff57a000 (96M)
+kmem_large_ranges[1]    : 0 - 0 (0B)
+kmem_large_ranges[2]    : 0 - 0 (0B)
+kmem_large_ranges[3]    : 0 - 0 (0B)
+kmem_large_ranges[4]    : 0xfffffffbba849400 - 0xfffffffbeed7a000 (837M)
+kmem_large_ranges[5]    : 0xfffffff1d3ca0a00 - 0xfffffff48e583000 (10G)
+"vm_compressor_mode" is 8
+mapping deprecated VM_PAGER_FREEZER_DEFAULT to VM_PAGER_FREEZER_COMPRESSOR_NO_SWAP
+zone_init: pgzalloc  0xfffffff48eb14000:0xfffffff48eed1000 (3828K) [478 slots]
+zone_init: map VM    0xfffffff48eed1000:0xfffffff5754a7000 (3685M)
+zone_init: map RO    0xfffffff5754a7000:0xfffffff5c2144000 (1228M)
+zone_init: map GEN0  0xfffffff5c2144000:0xfffffff6a871b000 (3685M)
+zone_init: map GEN1  0xfffffff6a871b000:0xfffffff78ecf2000 (3685M)
+zone_init: map GEN2  0xfffffff78ecf2000:0xfffffff8752c9000 (3685M)
+zone_init: map GEN3  0xfffffff8752c9000:0xfffffff95b8a0000 (3685M)
+zone_init: map DATA  0xfffffff95b8a0000:0xfffffffa8eb14000 (4914M)
+zone_init: metadata  0xfffffffa8eb24000:0xfffffffa94b24000 (96M)
+zone_init: metabits  0xfffffffa94b24000:0xfffffffa950c0000 (5M)
+zone_init: extra     0:0 (0B)
+Unable to find vm tag  for btlog
+VM bootstrap done: 39 maps, 112 entries and 116 holes left
+Firehose configured: 16 chunks, 8 io pages
+Log queues configured: slot count: 8, per-slot size: 32768, total size: 262144
+Long logs support configured: size: 16384
+OSLog stream configured: stream: 8192 bytes, cache: 2112 bytes
+OSLog stream verification: 0
+standard timeslicing quantum is 10000 us
+standard background quantum is 2500 us
+mig_table_max_displ = 54 mach_kobj_count = 372
+Serial requested, consistent debug disabled or debug boot arg not present, configuring debugging over serial
+iBoot version:
+iBoot Stage 2 version:
+IONVRAM.cpp:initImageFormat:1433 - NVRAM size is 8192 bytes
+IONVRAM.cpp:getNVRAMProperties:1244 - _bankSize=0x2000, _bankCount=0x1, _currentBank=0
+IONVRAMCHRPHandler.cpp:unserializeImage:479 - NVRAM : commonPartitionOffset - 0x30, commonPartitionSize - 0x800, systemPartitionOffset - 0xffffffff, systemPartitionSize - 0
+lockdown_mode: lockdown mode in nvram is off
+Darwin Image4 Validator Version 6.3.0: Fri Jul 11 17:30:14 PDT 2025; root:AppleImage4-257.140.2~280/AppleImage4/RELEASE_ARM64
+calling mpo_policy_init for AppleImage4
+Security policy loaded: AppleImage4 hooks (AppleImage4)
+AppleImage4: no legacy blob present
+AppleImage4: magazine[pdmg]: failed to read nonce slot data: 2
+AppleImage4: magazine[cptx]: failed to read nonce slot data: 2
+AppleImage4: magazine[dvdi]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1bt]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ab]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1gn]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1sm]: failed to read nonce slot data: 2
+AppleImage4: magazine[c1ep]: failed to read nonce slot data: 2
+AppleImage4: root power domain not yet available: 19
+AMFI: queried model name from device tree: iPad7,1
+calling mpo_policy_init for AMFI
+Security policy loaded: Apple Mobile File Integrity (AMFI)
+AMFI: Booted in a VM
+calling mpo_policy_init for Sandbox
+Security policy loaded: Seatbelt sandbox policy (Sandbox)
+attempting to load 2 external trust cache modules
+loaded external trust cache module: 0
+loaded external trust cache module: 1
+completed loading external trust cache modules
+No POST boot-arg set.
+AppleARMBootPerf: Error: profile handoff region not found (1)
+AppleARMBootPerf: Error: failed to publish profile data (1)
+AppleARMSFRManifest: Starting
+AppleARMSFRManifest: Error: Failed to open reg-entry /chosen/secure-boot-hashes
+AppleARMSFRManifest: Error: Failed to find property boot-manifest-hash
+AppleARMSFRManifest: Error: Failed to find manifest hash
+AppleARMSFRManifest: Error: Failed to locate manifest information
+AppleARMSFRManifest: Error: Failed to find entry /chosen/iBoot
+AppleARMSFRManifest: Error: Failed to publish sfr manifest
+virtual bool CoreAnalyticsHub::start(IOService *)::139:CoreAnalyticsHub start
+Registered CoreAnalyticsHub functions with xnu.virtual bool CoreAnalyticsHub::start(IOService *)::218:CoreAnalyticsHub start completed
+Copyright (c) 1982, 1986, 1989, 1991, 1993
+	The Regents of the University of California. All rights reserved.
+
+MAC Framework successfully initialized
+using 9797 buffer headers and 6946 cluster IO buffer headers
+ktriage_register_subsystem_strings: set subsystem 8 strings
+mbinit: done [64 MB total pool size, (64/0) split]
+dlil_init: Waiting for all the create dlil kernel threads to get scheduled at least once.
+sd: csd raw 00400900 00000b00 53443030 9c534f55 -> most-significant-firstsd: adopting the GPT capacity 20971520 blocks; the CSD said 196736NativeSd: owner signature and hash table verified for SystemOS
+NativeSd: published SystemOS, 3303014400 bytes, read-only
+NativeSd: owner signature and hash table verified for OS
+NativeSd: published OS, 6077580800 bytes, read-only
+dlil_init: All the created dlil kernel threads have been scheduled at least once. Proceeding.
+ifnet_attach: All kernel threads created for interface lo0 have been scheduled at least once. Proceeding.
+skip attaching fsw to lo0 using legacy TX modelAMFI: Enabling developer mode since protected data is not available
+com.apple.AppleFSCompressionTypeZlib kmod start
+apfs_module_start:3232: load: com.apple.filesystems.apfs, v2236.140.6, apfs-2236.140.6, 2025/07/11
+ktriage_register_subsystem_strings: set subsystem 7 strings
+dev_init:303: disk0 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk0 device_handle block size 4096 block count 806400 features 0 internal
+nx_mount:1275: disk0 initializing cache w/hash_size 4096 and cache size 10064
+dev_init:303: disk1s1 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk1s1 device_handle block size 4096 block count 1483776 features 0 internal
+nx_mount:1275: disk1s1 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1617: disk1s1 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk1s1 stable checkpoint indices: desc 2 data 4
+install_apfs_vfs_fs:8248: apfs: speculative telemetry feature ENABLED by boot-arg
+apfs_sysctl_register:1407: done registering sysctls.
+import_iboot_forwarded_roothash:3491: importing root hash (basesystem ? 0)...
+apfs_extract_root_hash_arm:13275: could not retrieve system-volume-auth-blob from device tree
+import_iboot_forwarded_roothash:3496: apfs_extract_root_hash_and_manifest failed with error: No such file or directory (2)
+IOCPUInterruptController: not registry member at registerService()
+com.apple.AppleFSCompressionTypeZlib load succeeded
+Setting up notifier for CoreAnalyticsHub
+AppleImage4: magazine[cptx]: magazine data cannot be written: 30
+AppleImage4: magazine[zine]: magazine write failed; may be expected: 30
+[System Event] [937005980] [INFO] [Subsystem: nvram] [Event: sync] triggered
+IONVRAMCHRPHandler.cpp:serializeVariables:615 - No _nvramController
+IONVRAMCHRPHandler.cpp:sync:894 - serializeVariables failed, ret=0xe00002d8[System Event] [937046657] [INFO] [Subsystem: nvram] [Event: sync] completed with ret=e00002d8
+Waiting on <dict ID="0"><key>IOProviderClass</key><string ID="1">IOMedia</string><key>IOPropertyMatch</key><dict ID="2"><key>UUID</key><string ID="3">04769D26-2CA0-4825-B443-E2E5F88300F2</string></dict></dict>
+Got boot device = IOService:/ArmDTPlatform/sdmmc@2C0000/NativeSd/NativeSdBlock/IOBlockStorageDriver/LCKFB OS Media/IOGUIDPartitionScheme/Untitled 1@1/AppleAPFSContainerScheme/AppleAPFSMedia/AppleAPFSContainer/DawnUpdate21H461.J120J121J207J208OS@1
+BSD root: disk2s1, major 1, minor 4
+spec_open : si_devbsdunit initialized to (1), throttle_mask is (0x6), isssd is (0)
+disk2s1: device is not readable.
+mockfs_mountroot failed: 13
+apfs_vfsop_mountroot:2965: apfs: mountroot called!
+spec_open : si_devbsdunit initialized to (1), throttle_mask is (0x6), isssd is (0)
+dev_init:303: disk2 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk2 device_handle block size 4096 block count 1483776 features 0 internal
+nx_mount:1275: disk2 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1617: disk2 checkpoint search: largest xid 418, best xid 418 @ 3
+nx_mount:1644: disk2 stable checkpoint indices: desc 2 data 4
+apfs_vfsop_mount:2675: disk2 Promoter has been locked
+fs_lookup_root_snapshot_name:373: disk2s1 failed to get root-snapshot-name from DT
+apfs_find_named_root_snapshot_xid:2035: disk2s1 failed to retrieve default root snapshot xid: No such file or directory (2)
+apfs_find_named_root_snapshot_xid:2073: disk2s1 The global payload bytes pointer is NULL
+apfs_vfsop_mount:2714: disk2s1 failed to find named root snapshot: Need authenticator (81)
+apfs_log_op_with_proc:3091: disk2s1 mounting volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+handle_mount:817: disk2s1 vol-uuid: 04769D26-2CA0-4825-B443-E2E5F88300F2 block size: 4096 block count: 1483776 (unencrypted; flags: 0x1; features: 8.0.12)
+handle_mount:830: disk2s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk2s1 mount-complete volume DawnUpdate21H461.J120J121J207J208OS, requested by: kernel_task (pid 0); parent: kernel_task (pid 0)
+is_root_hash_authentication_required_ios:472: disk2s1 Release kext, booting xid: 0
+is_root_hash_authentication_required:555: disk2s1 Root Volume, root hash authentication is required
+tspi-4m: cryptographically verified read-only TF root (device 16777220, Apple status 80)
+VM Swap Subsystem is ON
+Failed to open swap file 30
+vm_swap_create_file failed @ 39 secs
+nx_mount:1617: disk0 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk0 stable checkpoint indices: desc 8 data 16
+No POST boot-arg set.
+tspi-4m: mounting read-only verified SystemOS from /dev/disk3s1 over /
+spec_open : si_devbsdunit initialized to (0), throttle_mask is (0x9), isssd is (0)
+spec_open : si_devbsdunit initialized to (0), throttle_mask is (0x9), isssd is (0)
+dev_init:303: disk3 device accelerated crypto: 0 (compiled @ Jul 11 2025 17:34:16)
+dev_init:306: disk3 device_handle block size 4096 block count 806400 features 0 internal
+nx_mount:1275: disk3 initializing cache w/hash_size 4096 and cache size 10064
+nx_mount:1617: disk3 checkpoint search: largest xid 14, best xid 14 @ 9
+nx_mount:1644: disk3 stable checkpoint indices: desc 8 data 16
+apfs_log_op_with_proc:3091: disk3s1 mounting volume DawnUpdate21H461.J120J121J207J208SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+handle_mount:817: disk3s1 vol-uuid: 8846FE78-2910-4297-AF97-D59BB6F8FC16 block size: 4096 block count: 806400 (unencrypted; flags: 0x1; features: 28.0.2)
+handle_mount:830: disk3s1 setting dev block size to 4096 from 512
+apfs_log_op_with_proc:3091: disk3s1 mount-complete volume DawnUpdate21H461.J120J121J207J208SystemCryptex, requested by: init (pid 1); parent: kernel_task (pid 0)
+tspi-4m: verified read-only SystemOS is the upper root layer (device 16777222)
+tspi-4m: dyld cache directory is on the verified SystemOS mount
+load_init_program: attempting to load /usr/appleinternal/sbin/launchd.development
+load_init_program: attempting to load /sbin/launchd
+shared_region: 0xc28388d5d0bee49f [1(launchd)] check_np(0x16f3e3bc0) vm_shared_region_start_address() failed
+Darwin Ignition Sequence Version 1.0.0: Fri Jul 11 17:33:51 PDT 2025; root:libignition-56~62436/libignition_core/RELEASE_ARM64
+libignition: 1: arguments           :
+libignition: 1:   ignition level    : 0x5
+libignition: 1:   force dylib root  : 0x0
+libignition: 1:   halt after stage  : n/a
+libignition: 1: configuration         :
+libignition: 1:   program             : launchd
+libignition: 1:   os environment      : main
+libignition: 1:   rd                  : n/a
+libignition: 1:   arp0                : n/a
+libignition: 1:   rp                  : n/a
+libignition: 1:   pivot src           : n/a
+libignition: 1:   root ramdisk        : 0x0
+libignition: 1:   restore             : 0x0
+libignition: 1:   root device info    : 0x0
+libignition: 1:   can haz debugger    : 0x0
+libignition: 1:   rootfs mount flags  : 0x14809021
+libignition: 1:   ecid                : 0x0
+libignition: 1:   hardware target     : j120ap
+libignition: 1:   initproc            : 0x1
+libignition: 1:   single user         : 0x0
+libignition: 1:   userspace reboot    : 0x0
+libignition: 1:   secure boot level   : 0x0
+libignition: 1:   os version          : n/a
+libignition: 1: parameters          :
+libignition: 1:   version           : 0x1
+libignition: 1:   argc              : 0x1
+libignition: 1:   log fd            : 0xffffffffffffffff
+libignition: 1:   platform          : 0x2
+libignition: 1: boot spec           :
+libignition: 1:   name              : local
+libignition: 1:   stage count       : 0x7
+libignition: 1:        hello: commence primary ignition
+libignition: 1:        hello: hello from launchd.1
+libignition: 1:      preboot: mounting preboot
+handle_get_dev_by_role:15298: disk3s1 could not find volume with role 0x10 in (container/volume group) disk3
+libignition: 1: failed to lookup preboot: 2
+libignition: 1:      preboot: failed to get preboot device: 2
+libignition: 1:      preboot: ignition failed: 2
+libignition: 1: ignition boot failed: 2
+ignite() returned 2
+shared_region: 0xc28388d5d0bee49f [1(launchd)] check_np(0x16f3e3160) vm_shared_region_start_address() failed

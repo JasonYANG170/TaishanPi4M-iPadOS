@@ -1,0 +1,67 @@
+TaishanPi 4M: implement strong evb10_range_is_file_backed() for Mali boCreateHost.
+
+--- a/osfmk/kern/bsd_kern.c
++++ b/osfmk/kern/bsd_kern.c
+@@ -2007,3 +2007,62 @@
+ 	    get_saved_state_esr(user), (unsigned long long)get_saved_state_far(user));
+ 	opi5plus_user_chain(task, thread, user);
+ }
++
++#include <vm/vm_object.h>
++#include <vm/vm_protos.h>
++
++/*
++ * Used by package/Mali/Mali.cpp (boCreateHost): return TRUE if any part of [ptr, ptr + size)
++ * in task's address space is backed by a vnode pager (or a shadow object with a vnode pager).
++ * Copying such pages avoids holding vm_object activity counts across vm_object_destroy().
++ */
++boolean_t
++evb10_range_is_file_backed(task_t task, uint64_t ptr, uint64_t size)
++{
++	vm_map_t map;
++	vm_map_offset_t addr = (vm_map_offset_t)ptr;
++	const vm_map_offset_t end = (vm_map_offset_t)(ptr + size);
++	boolean_t backed = FALSE;
++
++	if (task == TASK_NULL || size == 0 || end < addr) {
++		return FALSE;
++	}
++	map = get_task_map_reference(task);
++	if (map == VM_MAP_NULL) {
++		return FALSE;
++	}
++	vm_map_lock_read(map);
++	while (addr < end && !backed) {
++		vm_map_entry_t entry;
++		vm_object_t object;
++
++		if (!vm_map_lookup_entry(map, addr, &entry) || entry->is_sub_map) {
++			break;
++		}
++		object = VME_OBJECT(entry);
++		if (object != VM_OBJECT_NULL) {
++			vm_object_lock(object);
++		}
++		while (object != VM_OBJECT_NULL) {
++			vm_object_t next = object->shadow;
++			boolean_t vnode = object->pager != MEMORY_OBJECT_NULL && vnode_pager_lookup_vnode(object->pager) != NULL;
++
++			if (next != VM_OBJECT_NULL) {
++				vm_object_lock(next);
++			}
++			vm_object_unlock(object);
++			if (vnode) {
++				backed = TRUE;
++				if (next != VM_OBJECT_NULL) {
++					vm_object_unlock(next);
++				}
++				break;
++			}
++			object = next;
++		}
++		addr = entry->vme_end;
++	}
++	vm_map_unlock_read(map);
++	vm_map_deallocate(map);
++	return backed;
++}

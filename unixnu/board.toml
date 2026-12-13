@@ -1,0 +1,143 @@
+schema_version = 2
+
+[board]
+name = "taishanpi4m"
+soc = "RK3588"
+soc_source = "rk3588"
+os_profile = "ipados-17.7.11-21H461"
+description = "LCKFB Taishan Pi 4M V1 (RK3588, 32 GiB, TF root, HDMI GOP + Mali-G610 Metal)"
+kit = "opi5plus"
+
+[userdata]
+first_lba = 0
+last_lba = 25165823
+lba_bytes = 512
+windows = [
+  { name = "OS", component = "OS" },
+  { name = "SystemOS", component = "Cryptex1,SystemOS" },
+]
+
+[kernel]
+defconfig = "taishanpi4m_defconfig"
+config_fragments = ["arch:configs/common.config", "soc:configs/rk3588.config", "os:configs/ipados.config"]
+patch_series = ["arch:patches/xnu/series", "soc:patches/xnu/series", "os:patches/xnu/series", "device:patches/xnu/series"]
+archives = [
+  "build-link-stubs.py",
+  "build-mockfs-fixture.py",
+  "build-libpthread-kernel.py",
+  "build-corecrypto-14.py",
+  "build-corecrypto-14.py --namespace",
+  "component:ArmDTPlatform",
+  "apply-armcpu-patches.py",
+  "component:ArmCpu",
+  "component:AppleKeyStoreState",
+  "component:SoftwareAES",
+  "build-software-aes-bindings.py",
+  "build-opi5plus-drivers.py Rk3588Emmc",
+  "bind-emmc-storage.py",
+  "build-sd-driver.py NativeSd",
+  "bind-sd-storage.py",
+  "build-rk3588-vop-direct.py",
+  "build-opi5plus-usb.py",
+  "build-opi5plus-display.py",
+  "build-mali-firmware.py",
+  "build-opi5plus-drivers.py Mali",
+]
+
+[device_tree]
+source = "device:dts/taishanpi4m.dts"
+include_dirs = ["soc:dts"]
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu", "SoftwareAES", "GopFramebuffer", "AppleKeyStoreState", "XnuPrelink", "DarwinBoot"]
+
+[payload]
+volume = "TSPI4MESP"
+size_mib = 128
+loader = "firmware"
+title = "UniXNU Taishan Pi 4M (iPadOS 17.7.11)"
+dram_size = "0x100000000"
+panic_screen = false
+trust_cache_sha256 = [
+  "e157e3d0106a2310d53ae91a7ed053cb3b7e44316342a04f7d3c2d36684beb63",
+]
+kernel_args = [
+  "-v",
+  "serial=1",
+  "debug=0x10014e",
+  "sheng-smp=1",
+  "armcpu-self-ipi=1",
+  "armcpu-mmio-sgi=0",
+  "cpumask=31",
+  "sched-slowcpus=240",
+  "offline-apfs-load=1",
+  "offline-mobile-graphics-load=1",
+  "emmc=4",
+  "emmc-root-trust=1",
+  "emmc-data-ram=1",
+  "emmc-data-persist=1",
+  "sd=0",
+  "sd-data-seed=1",
+  "sd-ps=300",
+  "sd-exit=1",
+  "sd-watchdog=15",
+  "no-lc=1",
+  "offline-legacy-register=1",
+  "offline-legacy-phase=4",
+  "offline-legacy-gop=1",
+  "offline-legacy-unit-scale=2",
+  "offline-legacy-pm=1",
+  "offline-legacy-validate=1",
+  "offline-legacy-transfer=1",
+  "offline-legacy-cpu-present=1",
+  "offline-legacy-default-surface=0",
+  "offline-legacy-adopt-surface=1",
+  "sheng-vsync=60",
+  "rk3588-vop-direct=1",
+  "rk3588-vop-esmart=2",
+  "rk3588-vop-vp=2",
+  "rk3588-vop-fence=1",
+  "opi5-gop-mirror=0",
+  "sheng-aks=1",
+  "offline-key-events=1",
+  "opi5-hid=1",
+  "opi5-hid-input=2",
+  "opi5-usb=5",
+  "mali=8",
+  "mali-metal=1",
+  "mali-sched-wait=2",
+  "mali-pll=0",
+  "mali-div=1",
+  "opi5plus-bt=SpringBoard",
+  "opi5plus-bt2=backboardd",
+  "opi5plus-bt-secs=60",
+  "panic_on_crash_disabled=1",
+]
+
+[payload.adt]
+chip_id = "0x1"
+unique_chip_id = "required"
+owned_memory_size = "0xF8000000"
+packed_data_ramdisk = false
+root_match_volume_uuid = "04769D26-2CA0-4825-B443-E2E5F88300F2"
+
+[adt]
+[adt.defaults]
+[adt.defaults.u32]
+sleep-disabled = 1
+vmm-present = 1
+
+[adt.product]
+[adt.product.string]
+model = "lckfb,tspi-4m-rk3588"
+[adt.product.u32]
+thin-bezel = 1
+
+[adt.buttons]
+[adt.buttons.string]
+compatible = "buttons"
+device_type = "buttons"
+[adt.buttons.strings]
+button-names = ["hold", "voldown", "volup"]
+[adt.buttons.u32]
+home-button-type = 2
